@@ -1,0 +1,69 @@
+// .telefon (ozka postavitev) je skupni razred v styles.scss
+
+.soba {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 18px;
+  text-align: center;
+  background: var(--zelena-svetla);
+  border: 3px solid var(--crna);
+  border-radius: 14px;
+
+  .koda {
+    margin: 0;
+    font-family: 'Rye', serif;
+    font-size: 48px;
+    letter-spacing: 6px;
+    color: var(--rumena);
+  }
+
+  .igra {
+    margin: 0;
+    font-size: 14px;
+    color: var(--besedilo-mehko);
+  }
+}
+
+.namig {
+  margin: -10px 0 0;
+  font-size: 13px;
+  color: var(--sivo);
+}
+
+.ze-tukaj {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  li {
+    padding: 6px 12px;
+    font-size: 15px;
+    font-weight: 600;
+    background: var(--zelena-svetla);
+    border: 2px solid var(--rob);
+    border-radius: 999px;
+
+    span {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--medenina);
+    }
+  }
+}
+
+.nazaj {
+  font-size: 14px;
+  text-align: center;
+  color: var(--besedilo-mehko);
+}

@@ -61,41 +61,11 @@
   color: var(--sivo);
 }
 
-// Javna / zasebna kot dve kartici z radio gumbom
+// Javna / zasebna kot dve kartici (.moznost je skupni razred v styles.scss)
 .vidnost {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
-
-  .moznost {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 4px 10px;
-    align-items: center;
-    padding: 14px 16px;
-    background: var(--zelena);
-    border: 2px solid var(--rob);
-    border-radius: 12px;
-    cursor: pointer;
-
-    input {
-      width: 20px;
-      height: 20px;
-      margin: 0;
-      accent-color: var(--rumena);
-    }
-
-    .ime { font-weight: 700; }
-
-    .opis {
-      grid-column: 2;
-      font-size: 14px;
-      color: var(--besedilo-mehko);
-    }
-
-    // označena možnost dobi medeninast rob (brez @if, samo CSS)
-    &:has(input:checked) { border: 3px solid var(--medenina); }
-  }
 }
 
 .gumbi {

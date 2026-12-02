@@ -1,0 +1,30 @@
+<!-- Gost se pridruži sobi s telefonom: brez računa, samo vzdevek -->
+<div class="telefon">
+
+  <div class="soba">
+    <span class="oznaka-polja">Soba</span>
+    <p class="koda">K7QX</p>
+    <p class="igra">Maturantski izlet · Kdo bi najverjetneje</p>
+  </div>
+
+  <app-text-input oznaka="Tvoj vzdevek" namig="npr. Žan"></app-text-input>
+  <p class="namig">Vzdevek vidijo vsi v sobi. Računa ne rabiš.</p>
+
+  <div class="ze-tukaj">
+    <span class="oznaka-polja">Že v sobi · 5</span>
+    <ul>
+      <li>Filip <span>gostitelj</span></li>
+      <li>Ana</li>
+      <li>Maja</li>
+      <li>Luka</li>
+      <li>Nika</li>
+    </ul>
+  </div>
+
+  <div class="prostor"></div>
+
+  <a class="povezava" routerLink="/soba/K7QX/glas">
+    <app-button velikost="velik" [siroko]="true">Pridruži se</app-button>
+  </a>
+  <a class="nazaj" routerLink="/">Napačna koda? Nazaj</a>
+</div>

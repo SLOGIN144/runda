@@ -1,0 +1,35 @@
+<!-- Igralec prijavi neprimerno vprašanje, admin ga nato pregleda -->
+<div class="telefon">
+  <h1>Prijavi vprašanje</h1>
+
+  <app-question-card predloga="Resnica ali izziv" besedilo="Pošlji zadnjo fotko v galeriji v skupino." [majhna]="true"></app-question-card>
+
+  <div class="razlogi">
+    <span class="oznaka-polja">Zakaj ni primerno?</span>
+    <label class="moznost">
+      <input type="radio" name="razlog" checked>
+      <span class="ime">Žaljivo ali sovražno</span>
+    </label>
+    <label class="moznost">
+      <input type="radio" name="razlog">
+      <span class="ime">Nevaren izziv</span>
+    </label>
+    <label class="moznost">
+      <input type="radio" name="razlog">
+      <span class="ime">Razkriva zasebne stvari</span>
+    </label>
+    <label class="moznost">
+      <input type="radio" name="razlog">
+      <span class="ime">Drugo</span>
+    </label>
+  </div>
+
+  <app-text-area oznaka="Dodaj opombo (neobvezno)" namig="Kaj je narobe?" [vrstice]="2"></app-text-area>
+
+  <p class="namig">Prijava je anonimna. Admin vprašanje pregleda in ga po potrebi skrije.</p>
+
+  <a class="povezava" routerLink="/soba/K7QX/glas">
+    <app-button vrsta="opeka" velikost="velik" [siroko]="true">Pošlji prijavo</app-button>
+  </a>
+  <a class="nazaj" routerLink="/soba/K7QX/glas">Prekliči in nazaj v igro</a>
+</div>

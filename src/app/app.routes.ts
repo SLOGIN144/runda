@@ -9,6 +9,8 @@ import { Explore } from './pages/explore/explore';
 import { Lobby } from './pages/lobby/lobby';
 import { Play } from './pages/play/play';
 import { RoundResult } from './pages/round-result/round-result';
+import { JoinRoom } from './pages/join-room/join-room';
+import { ReportQuestion } from './pages/report-question/report-question';
 import { Vote } from './pages/vote/vote';
 import { Admin } from './pages/admin/admin';
 
@@ -24,6 +26,8 @@ export const routes: Routes = [
   { path: 'soba/:koda/igra', component: Play },
   { path: 'soba/:koda/rezultat', component: RoundResult },
   { path: 'soba/:koda/glas', component: Vote },
+  { path: 'soba/:koda/pridruzi', component: JoinRoom },
+  { path: 'soba/:koda/prijavi', component: ReportQuestion },
   { path: 'admin', component: Admin },
   { path: '**', redirectTo: '' }
 ];

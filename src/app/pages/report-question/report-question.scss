@@ -1,0 +1,29 @@
+// .telefon (ozka postavitev) in .moznost (izbira z radio gumbom) sta skupna razreda v styles.scss
+
+h1 {
+  margin: 0;
+  font-family: 'Rye', serif;
+  font-weight: 400;
+  font-size: 28px;
+  text-align: center;
+  color: var(--rumena);
+}
+
+.razlogi {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.namig {
+  margin: 0;
+  font-size: 13px;
+  text-align: center;
+  color: var(--sivo);
+}
+
+.nazaj {
+  font-size: 14px;
+  text-align: center;
+  color: var(--besedilo-mehko);
+}
