@@ -1,0 +1,15 @@
+<div class="ozadje">
+  <div class="okno">
+
+    <!-- zavihka sta povezavi, routerLinkActive obarva tistega, na katerem si -->
+    <nav class="zavihki">
+      <a routerLink="/prijava" routerLinkActive="izbran">Prijava</a>
+      <a routerLink="/registracija" routerLinkActive="izbran">Registracija</a>
+    </nav>
+
+    <h1>{{ naslov() }}</h1>
+    <p class="opis">{{ opis() }}</p>
+
+    <ng-content></ng-content>
+  </div>
+</div>

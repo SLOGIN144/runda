@@ -18,14 +18,7 @@
      <div class="polja">
       <app-text-input oznaka="Ime igre" vrednost="Maturantski izlet"></app-text-input>
 
-      <div class="skupina">
-        <span class="oznaka-polja">Predloga</span>
-        <div class="predloge">
-          <button type="button" class="izbrana">Kdo bi najverjetneje</button>
-          <button type="button">Resnica ali izziv</button>
-          <button type="button">Še nikoli nisem</button>
-        </div>
-      </div>
+      <app-template-picker izbrana="kdo" [opisi]="false"></app-template-picker>
 
       <app-wildness-picker></app-wildness-picker>
 

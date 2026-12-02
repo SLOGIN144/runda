@@ -1,0 +1,20 @@
+<div class="predloge" [class.brez-opisov]="!opisi()">
+  <span class="oznaka-polja">Predloga</span>
+
+  <div class="mozne">
+    <button type="button" class="predloga" [class.izbrana]="izbrana() === 'kdo'">
+      <span class="ime">Kdo bi najverjetneje</span>
+      <span class="opis">Vsi skrito glasujejo na telefonu. Kdor dobi največ glasov, pije.</span>
+    </button>
+
+    <button type="button" class="predloga" [class.izbrana]="izbrana() === 'resnica'">
+      <span class="ime">Resnica ali izziv</span>
+      <span class="opis">Igralec izbere resnico ali izziv. Če noče, pije.</span>
+    </button>
+
+    <button type="button" class="predloga" [class.izbrana]="izbrana() === 'nikoli'">
+      <span class="ime">Še nikoli nisem</span>
+      <span class="opis">Kdor je to že naredil, pije. Brez skrivanja.</span>
+    </button>
+  </div>
+</div>

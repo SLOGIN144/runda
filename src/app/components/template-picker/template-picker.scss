@@ -1,0 +1,52 @@
+.predloge {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mozne {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+}
+
+.predloga {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  text-align: left;
+  font-family: 'Bitter', serif;
+  background: var(--zelena);
+  color: var(--krem);
+  border: 2px solid var(--rob);
+  border-radius: 12px;
+  cursor: pointer;
+
+  .ime {
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .opis {
+    font-size: 14px;
+    line-height: 1.35;
+    color: var(--besedilo-mehko);
+  }
+
+  &:hover { border-color: var(--medenina); }
+
+  &.izbrana {
+    background: var(--rumena);
+    color: var(--zelena);
+    border: 3px solid var(--crna);
+
+    .opis { color: var(--rjava); }
+  }
+}
+
+// Ozka različica: samo imena, ena pod drugo
+.brez-opisov {
+  .mozne { grid-template-columns: 1fr; }
+  .opis { display: none; }
+}

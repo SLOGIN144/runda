@@ -1,0 +1,53 @@
+<div class="stran">
+
+  <div class="glava">
+    <a class="nazaj" routerLink="/moje-igre">← Moje igre</a>
+    <h1>Nova igra</h1>
+    <p class="podnaslov">Izberi predlogo in nastavi igro. Vprašanja dodaš v naslednjem koraku.</p>
+  </div>
+
+  <app-panel class="obrazec">
+
+    <!-- 1. Ime in opis -->
+    <section class="korak">
+      <h2><span class="st">1</span> Ime in opis</h2>
+      <app-text-input oznaka="Ime igre" namig="npr. Maturantski izlet"></app-text-input>
+      <app-text-area oznaka="Opis (neobvezno)" namig="Za koga je igra in kdaj jo igrate?"></app-text-area>
+    </section>
+
+    <!-- 2. Predloga -->
+    <section class="korak">
+      <h2><span class="st">2</span> Kako se igra</h2>
+      <app-template-picker izbrana="kdo"></app-template-picker>
+    </section>
+
+    <!-- 3. Divjost -->
+    <section class="korak">
+      <h2><span class="st">3</span> Kako divja bo</h2>
+      <app-wildness-picker></app-wildness-picker>
+      <p class="namig">Divjost lahko pozneje nastaviš tudi za vsako vprašanje posebej.</p>
+    </section>
+
+    <!-- 4. Kdo jo vidi -->
+    <section class="korak">
+      <h2><span class="st">4</span> Kdo jo vidi</h2>
+      <div class="vidnost">
+        <label class="moznost">
+          <input type="radio" name="vidnost" checked>
+          <span class="ime">Zasebna</span>
+          <span class="opis">Vidiš in igraš jo samo ti.</span>
+        </label>
+        <label class="moznost">
+          <input type="radio" name="vidnost">
+          <span class="ime">Javna</span>
+          <span class="opis">Pokaže se v Raziskuj, igrajo jo lahko vsi.</span>
+        </label>
+      </div>
+    </section>
+
+    <div class="gumbi">
+      <a class="povezava" routerLink="/moje-igre"><app-button vrsta="obroba" velikost="velik">Prekliči</app-button></a>
+      <a class="povezava" routerLink="/igra/1/uredi"><app-button velikost="velik">Ustvari igro →</app-button></a>
+    </div>
+  </app-panel>
+</div>

@@ -1,0 +1,115 @@
+.stran {
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.glava {
+  .nazaj {
+    font-size: 14px;
+    color: var(--besedilo-mehko);
+  }
+
+  h1 {
+    margin: 6px 0 4px;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .podnaslov {
+    margin: 0;
+    color: var(--besedilo-mehko);
+  }
+}
+
+// Vsak korak obrazca, med koraki črtkana črta
+.korak {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 22px;
+  border-bottom: 2px dashed var(--rob);
+
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  // številka koraka v krogcu
+  .st {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+    background: var(--medenina);
+    color: var(--zelena);
+    border: 2px solid var(--crna);
+    border-radius: 50%;
+  }
+}
+
+.namig {
+  margin: 0;
+  font-size: 14px;
+  color: var(--sivo);
+}
+
+// Javna / zasebna kot dve kartici z radio gumbom
+.vidnost {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+
+  .moznost {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 4px 10px;
+    align-items: center;
+    padding: 14px 16px;
+    background: var(--zelena);
+    border: 2px solid var(--rob);
+    border-radius: 12px;
+    cursor: pointer;
+
+    input {
+      width: 20px;
+      height: 20px;
+      margin: 0;
+      accent-color: var(--rumena);
+    }
+
+    .ime { font-weight: 700; }
+
+    .opis {
+      grid-column: 2;
+      font-size: 14px;
+      color: var(--besedilo-mehko);
+    }
+
+    // označena možnost dobi medeninast rob (brez @if, samo CSS)
+    &:has(input:checked) { border: 3px solid var(--medenina); }
+  }
+}
+
+.gumbi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 700px) {
+  .glava h1 { font-size: 28px; }
+
+  .vidnost { grid-template-columns: 1fr; }
+
+  .gumbi { flex-direction: column-reverse; align-items: stretch; }
+}

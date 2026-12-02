@@ -1,0 +1,26 @@
+<app-auth-box
+  naslov="Odpri račun"
+  opis="Z računom ustvariš svoje igre, napišeš svoja vprašanja in vidiš zgodovino zabav.">
+
+  <app-text-input oznaka="Uporabniško ime" namig="npr. sanker_miha"></app-text-input>
+  <app-text-input oznaka="Email" tip="email" namig="ime@primer.si"></app-text-input>
+
+  <div class="dve-polji">
+    <app-text-input oznaka="Geslo" tip="password" namig="••••••••"></app-text-input>
+    <app-text-input oznaka="Ponovi geslo" tip="password" namig="••••••••"></app-text-input>
+  </div>
+  <p class="namig">Geslo naj ima vsaj 8 znakov.</p>
+
+  <label class="kljukica">
+    <input type="checkbox">
+    Strinjam se s pravili uporabe in bom pil odgovorno.
+  </label>
+
+  <a class="povezava" routerLink="/moje-igre">
+    <app-button velikost="velik" [siroko]="true">Ustvari račun</app-button>
+  </a>
+
+  <div class="spodaj">
+    <span>Že imaš račun? <a routerLink="/prijava">Prijavi se</a></span>
+  </div>
+</app-auth-box>

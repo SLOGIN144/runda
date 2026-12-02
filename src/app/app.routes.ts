@@ -1,7 +1,9 @@
 import { Routes } from '@angular/router';
 import { Home } from './pages/home/home';
 import { Login } from './pages/login/login';
+import { Register } from './pages/register/register';
 import { MyGames } from './pages/my-games/my-games';
+import { NewGame } from './pages/new-game/new-game';
 import { GameEditor } from './pages/game-editor/game-editor';
 import { Explore } from './pages/explore/explore';
 import { Lobby } from './pages/lobby/lobby';
@@ -13,7 +15,9 @@ import { Admin } from './pages/admin/admin';
 export const routes: Routes = [
   { path: '', component: Home },
   { path: 'prijava', component: Login },
+  { path: 'registracija', component: Register },
   { path: 'moje-igre', component: MyGames },
+  { path: 'igra/nova', component: NewGame },
   { path: 'igra/:id/uredi', component: GameEditor },
   { path: 'raziskuj', component: Explore },
   { path: 'soba/:koda', component: Lobby },

@@ -1,21 +1,21 @@
-<div class="ozadje">
-  <div class="okno">
+<app-auth-box
+  naslov="Dobrodošel nazaj"
+  opis="Prijava je za gostitelje, ki ustvarjajo in shranjujejo svoje igre. Za igranje računa ne rabiš.">
 
-    <!-- zavihka Prijava / Registracija -->
-    <div class="zavihki">
-      <button type="button" class="izbran">Prijava</button>
-      <button type="button">Registracija</button>
-    </div>
+  <app-text-input oznaka="Email" tip="email" namig="ime@primer.si"></app-text-input>
+  <app-text-input oznaka="Geslo" tip="password" namig="••••••••"></app-text-input>
 
-    <h1>Dobrodošel nazaj</h1>
-    <p class="opis">Prijava je za gostitelje, ki ustvarjajo in shranjujejo svoje igre. Za igranje računa ne rabiš.</p>
+  <label class="kljukica">
+    <input type="checkbox" checked>
+    Ostani prijavljen
+  </label>
 
-    <app-text-input oznaka="Email" tip="email" namig="ime@primer.si"></app-text-input>
-    <app-text-input oznaka="Geslo" tip="password"></app-text-input>
+  <a class="povezava" routerLink="/moje-igre">
+    <app-button velikost="velik" [siroko]="true">Prijavi se</app-button>
+  </a>
 
-    <a class="povezava" routerLink="/moje-igre">
-      <app-button velikost="velik" [siroko]="true">Prijavi se</app-button>
-    </a>
-    <a class="pozabljeno" href="#">Pozabljeno geslo?</a>
+  <div class="spodaj">
+    <a href="#">Pozabljeno geslo?</a>
+    <span>Še nimaš računa? <a routerLink="/registracija">Registriraj se</a></span>
   </div>
-</div>
+</app-auth-box>

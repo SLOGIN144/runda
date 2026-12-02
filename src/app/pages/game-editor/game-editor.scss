@@ -53,33 +53,6 @@
     border-top: 2px dashed var(--rob);
   }
 
-  .predloge {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-
-    button {
-      min-height: 48px;
-      padding: 10px 14px;
-      text-align: left;
-      font-family: 'Bitter', serif;
-      font-size: 16px;
-      font-weight: 600;
-      background: var(--zelena);
-      color: var(--krem);
-      border: 2px solid var(--rob);
-      border-radius: 10px;
-      cursor: pointer;
-
-      &.izbrana {
-        font-weight: 700;
-        background: var(--rumena);
-        color: var(--zelena);
-        border: 3px solid var(--crna);
-      }
-    }
-  }
-
   .pravilo {
     display: flex;
     align-items: center;

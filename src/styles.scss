@@ -92,3 +92,32 @@ main.vsebina > :not(router-outlet) {
     padding: 24px 16px 32px;
   }
 }
+
+// Obrazci (prijava, registracija …)
+
+// Kljukica z besedilom
+.kljukica {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: var(--besedilo-mehko);
+  cursor: pointer;
+
+  input {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    accent-color: var(--rumena);
+  }
+}
+
+// Vrstica s povezavami pod obrazcem
+.spodaj {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  font-size: 15px;
+  color: var(--besedilo-mehko);
+}
