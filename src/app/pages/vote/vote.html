@@ -1,1 +1,22 @@
-<p>vote works!</p>
+<!-- Ozka postavitev kot na telefonu -->
+<div class="telefon">
+  <p class="runda">Runda 3 od 12 · Filip</p>
+
+  <app-question-card predloga="Kdo bi najverjetneje" besedilo="… se zaljubil v natakarja v hotelu?" [majhna]="true"></app-question-card>
+
+  <p class="oznaka-polja">Tvoj glas je skrit</p>
+
+  <div class="igralci">
+    <button type="button">Ana</button>
+    <button type="button" class="izbran">Žan</button>
+    <button type="button">Maja</button>
+    <button type="button">Luka</button>
+    <button type="button">Nika</button>
+    <button type="button" class="jaz">Filip (jaz)</button>
+  </div>
+
+  <div class="prostor"></div>
+
+  <app-button vrsta="opeka" velikost="velik" [siroko]="true">Oddaj glas za Žana</app-button>
+  <p class="pozirki">Tvoji požirki do zdaj: <strong>2</strong></p>
+</div>

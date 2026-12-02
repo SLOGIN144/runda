@@ -6,6 +6,7 @@ import { Component, input } from '@angular/core';
   styleUrl: './question-card.scss'
 })
 export class QuestionCard {
-  besedilo = input('Kdo bi najverjetneje …?');
-  stevilka = input('1');
+  predloga = input('Kdo bi najverjetneje');
+  besedilo = input('… ?');
+  majhna = input(false);   // true = manjša kartica za telefon
 }

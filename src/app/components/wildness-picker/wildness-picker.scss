@@ -1,45 +1,31 @@
 .divjost {
-  margin-bottom: 16px;
-
-  .naslov {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 6px;
-  }
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 
   .izbire {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
   }
 
   .izbira {
-    flex: 1;
+    height: 46px;
     font-family: 'Bitter', serif;
-    font-weight: bold;
-    font-size: 16px;
-    padding: 10px;
-    border: 3px solid var(--crna);
-    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
     background: var(--zelena);
     color: var(--krem);
+    border: 2px solid var(--rob);
+    border-radius: 10px;
     cursor: pointer;
-    opacity: 0.6;
 
+    // izbrana možnost je opečnata
     &.izbrana {
-      opacity: 1;
-      box-shadow: 4px 4px 0 var(--crna);
-    }
-
-    &.mild {
-      border-color: #8DB580;
-    }
-
-    &.spicy {
-      border-color: var(--rumena);
-    }
-
-    &.extreme {
-      border-color: var(--opeka);
+      font-weight: 700;
+      background: var(--opeka);
+      color: var(--krem-svetla);
+      border: 3px solid var(--crna);
     }
   }
 }

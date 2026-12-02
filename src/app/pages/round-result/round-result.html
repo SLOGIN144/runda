@@ -1,1 +1,49 @@
-<p>round-result works!</p>
+<!-- Vrstica z igro in kodo sobe -->
+<div class="info">
+  <span>Maturantski izlet · Runda 3 od 12</span>
+  <span class="vrednost">K7QX</span>
+</div>
+
+<div class="stran rezultat">
+
+  <!-- Levo: kdo pije -->
+  <section class="zmagovalec">
+    <p class="vprasanje">… se zaljubil v natakarja v hotelu?</p>
+    <p class="oznaka-polja">Miza je odločila</p>
+    <h1>Žan</h1>
+    <div class="pije">
+      <!-- ikona kozarca -->
+      <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3h12l-1.5 17a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1L6 3z"></path>
+        <path d="M6.6 9h10.8"></path>
+      </svg>
+      <span>pije 2 požirka</span>
+    </div>
+  </section>
+
+  <!-- Desno: glasovi -->
+  <app-panel class="glasovi">
+    <h2>Glasovi</h2>
+
+    <div class="glas prvi">
+      <div class="vrstica"><span>Žan</span><span>3</span></div>
+      <div class="trak"><div class="polnilo" style="width: 60%"></div></div>
+    </div>
+    <div class="glas">
+      <div class="vrstica"><span>Maja</span><span>1</span></div>
+      <div class="trak"><div class="polnilo" style="width: 20%"></div></div>
+    </div>
+    <div class="glas">
+      <div class="vrstica"><span>Luka</span><span>1</span></div>
+      <div class="trak"><div class="polnilo" style="width: 20%"></div></div>
+    </div>
+
+    <p class="namig">Kdo je glasoval za koga, ostane skrivnost.</p>
+
+    <a class="povezava" routerLink="/soba/K7QX/igra">
+      <app-button velikost="velik" [siroko]="true">Naslednje vprašanje</app-button>
+    </a>
+  </app-panel>
+</div>
+
+<div class="sank" aria-hidden="true"></div>

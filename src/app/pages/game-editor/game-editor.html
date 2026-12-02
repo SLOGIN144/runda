@@ -1,1 +1,74 @@
-<p>game-editor works!</p>
+<div class="stran">
+
+  <div class="glava">
+    <div>
+      <a class="nazaj" routerLink="/moje-igre">← Moje igre</a>
+      <h1>Urejanje igre</h1>
+    </div>
+    <div class="vrsta-gumbov">
+      <app-button vrsta="obroba">Shrani osnutek</app-button>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button>Igraj zdaj</app-button></a>
+    </div>
+  </div>
+
+  <div class="stolpca">
+
+    <!-- Levo: nastavitve igre -->
+    <app-panel class="nastavitve">
+     <div class="polja">
+      <app-text-input oznaka="Ime igre" vrednost="Maturantski izlet"></app-text-input>
+
+      <div class="skupina">
+        <span class="oznaka-polja">Predloga</span>
+        <div class="predloge">
+          <button type="button" class="izbrana">Kdo bi najverjetneje</button>
+          <button type="button">Resnica ali izziv</button>
+          <button type="button">Še nikoli nisem</button>
+        </div>
+      </div>
+
+      <app-wildness-picker></app-wildness-picker>
+
+      <div class="skupina locena">
+        <span class="oznaka-polja">Pravila</span>
+        <div class="pravilo">
+          <label for="p1">Največ glasov pije</label>
+          <input id="p1" type="number" value="2" class="stevilo">
+        </div>
+        <div class="pravilo">
+          <label for="p2">Izenačenje: pijeta oba</label>
+          <input id="p2" type="checkbox" checked>
+        </div>
+      </div>
+
+      <div class="pravilo locena">
+        <label for="javna">Javna igra <span class="namig">Vidijo jo vsi v Raziskuj</span></label>
+        <input id="javna" type="checkbox">
+      </div>
+     </div>
+    </app-panel>
+
+    <!-- Desno: tvoja vprašanja -->
+    <section class="vprasanja">
+      <div class="naslov">
+        <h2>Tvoja vprašanja <span>· 4</span></h2>
+        <span class="namig">Vsako vprašanje se začne s »Kdo bi najverjetneje …«</span>
+      </div>
+
+      <div class="dodaj">
+        <label for="novo" class="oznaka-polja">Dodaj svoje vprašanje</label>
+        <div class="vrsta">
+          <input id="novo" type="text" placeholder="… zaspal na avtobusu in zamudil postajo?">
+          <app-button vrsta="opeka">Dodaj</app-button>
+        </div>
+      </div>
+
+      <ol>
+        <app-question-list-item stevilka="1" besedilo="… pozabil potni list doma?" divjost="mild"></app-question-list-item>
+        <app-question-list-item stevilka="2" besedilo="… v prvi uri izgubil denarnico?" divjost="mild"></app-question-list-item>
+        <app-question-list-item stevilka="3" besedilo="… se zaljubil v natakarja v hotelu?" divjost="spicy"></app-question-list-item>
+        <app-question-list-item stevilka="4" besedilo="… prespal zajtrk vsak dan izleta?" divjost="mild"></app-question-list-item>
+      </ol>
+    </section>
+  </div>
+</div>

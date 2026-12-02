@@ -1,13 +1,51 @@
 .kartica {
-  margin-bottom: 16px;
-  background: var(--zelena-svetla);
-  border: 3px solid var(--crna);
-  border-radius: 12px;
-  box-shadow: 6px 6px 0 var(--crna);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
   padding: 20px;
+  background: var(--krem);
+  color: var(--zelena);
+  border: 3px solid var(--crna);
+  border-radius: 14px;
+  box-shadow: 0 6px 0 var(--crna);
 
-  h3 { margin: 0 0 4px; }
-  .predloga { margin: 0 0 12px; opacity: 0.8; }
-  .oznake { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-  .gumbi { display: flex; gap: 8px; }
+  .vrh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .predloga {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--opeka-temna);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .opis {
+    margin: 0;
+    font-size: 15px;
+    color: var(--rjava);
+  }
+
+  .gumbi {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 4px;
+
+    // gumbi si delijo širino
+    app-button {
+      flex: 1;
+    }
+  }
 }

@@ -8,6 +8,7 @@ import { Badge } from '../../ui/badge/badge';
   styleUrl: './question-list-item.scss'
 })
 export class QuestionListItem {
+  stevilka = input('1');
   besedilo = input('');
-  divjost = input('mild');
+  divjost = input('mild');   // mild, spicy, extreme
 }

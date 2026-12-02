@@ -1,6 +1,19 @@
-<ul class="igralci">
-  <li>🍺 Filip <span class="gostitelj">gostitelj</span></li>
-  <li>🍺 Maja</li>
-  <li>🍺 Luka</li>
-  <li>🍺 Nina</li>
+<!-- Čakalnica: igralci za mizo -->
+<ul class="ploscice" [hidden]="vrsta() !== 'ploscice'">
+  <li>Filip <span class="gostitelj">gostitelj</span></li>
+  <li>Ana</li>
+  <li>Žan</li>
+  <li>Maja</li>
+  <li>Luka</li>
+  <li class="caka">Čakam na naslednjega …</li>
+</ul>
+
+<!-- Igra: kdo je že glasoval -->
+<ul class="glasovi" [hidden]="vrsta() !== 'glasovanje'">
+  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Ana</li>
+  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Žan</li>
+  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Maja</li>
+  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Filip</li>
+  <li class="caka">Luka čaka …</li>
+  <li class="caka">Nika čaka …</li>
 </ul>

@@ -1,13 +1,64 @@
+// Kremna kartica z dvojnim medeninastim okvirjem, rahlo zasukana
 .vprasanje {
-  margin-bottom: 16px;
-  background: var(--krem);
-  color: var(--crna);
-  border: 4px solid var(--crna);
-  border-radius: 16px;
-  box-shadow: 8px 8px 0 var(--crna);
-  padding: 32px;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 44px 48px;
   text-align: center;
+  background: var(--krem);
+  color: var(--zelena);
+  border: 3px solid var(--crna);
+  border-radius: 16px;
+  box-shadow:
+    0 0 0 8px var(--zelena),
+    0 0 0 11px var(--medenina),
+    0 14px 0 11px var(--crna);
+  transform: rotate(-1deg);
 
-  .stevilka { font-weight: bold; color: var(--opeka); text-transform: uppercase; font-size: 14px; }
-  p { font-family: 'Rye', serif; font-size: 28px; margin: 12px 0 0; }
+  .predloga {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--opeka-temna);
+  }
+
+  .besedilo {
+    margin: 0;
+    font-size: 44px;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  // manjša različica (telefon)
+  &.majhna {
+    padding: 22px 20px;
+    border-radius: 14px;
+    box-shadow:
+      0 0 0 5px var(--zelena),
+      0 0 0 7px var(--medenina);
+    transform: none;
+
+    .predloga {
+      margin-bottom: 8px;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .besedilo {
+      font-size: 22px;
+      line-height: 1.25;
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .vprasanje {
+    padding: 28px 22px;
+
+    .besedilo {
+      font-size: 28px;
+    }
+  }
 }

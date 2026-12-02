@@ -1,16 +1,21 @@
 .statistika {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  padding: 20px;
+  padding: 16px;
   background: var(--zelena-svetla);
   border: 3px solid var(--crna);
   border-radius: 12px;
-  box-shadow: 4px 4px 0 var(--crna);
+
+  .oznaka {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--medenina);
+  }
 
   strong {
-    font-family: 'Rye', serif;
-    font-size: 40px;
-    color: var(--rumena);
+    font-size: 32px;
+    font-weight: 700;
   }
 }

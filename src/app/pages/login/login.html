@@ -1,1 +1,21 @@
-<p>login works!</p>
+<div class="ozadje">
+  <div class="okno">
+
+    <!-- zavihka Prijava / Registracija -->
+    <div class="zavihki">
+      <button type="button" class="izbran">Prijava</button>
+      <button type="button">Registracija</button>
+    </div>
+
+    <h1>Dobrodošel nazaj</h1>
+    <p class="opis">Prijava je za gostitelje, ki ustvarjajo in shranjujejo svoje igre. Za igranje računa ne rabiš.</p>
+
+    <app-text-input oznaka="Email" tip="email" namig="ime@primer.si"></app-text-input>
+    <app-text-input oznaka="Geslo" tip="password"></app-text-input>
+
+    <a class="povezava" routerLink="/moje-igre">
+      <app-button velikost="velik" [siroko]="true">Prijavi se</app-button>
+    </a>
+    <a class="pozabljeno" href="#">Pozabljeno geslo?</a>
+  </div>
+</div>

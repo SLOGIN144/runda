@@ -1,1 +1,28 @@
-<p>lobby works!</p>
+<div class="stran cakalnica">
+
+  <!-- Levo: koda sobe in igra -->
+  <section class="koda">
+    <p class="navodilo">Odpri <strong>runda.si</strong> na telefonu in vpiši kodo:</p>
+    <div class="tabla">K7QX</div>
+    <div class="igra">
+      <span class="oznaka-polja">Igra</span>
+      <span class="ime">Maturantski izlet</span>
+      <span class="opis">Kdo bi najverjetneje · Spicy · 12 rund</span>
+    </div>
+  </section>
+
+  <!-- Desno: igralci za mizo -->
+  <app-panel class="miza">
+    <div class="naslov">
+      <h1>Za mizo</h1>
+      <span>5 igralcev</span>
+    </div>
+    <app-player-list vrsta="ploscice"></app-player-list>
+    <a class="povezava" routerLink="/soba/K7QX/igra">
+      <app-button velikost="velik" [siroko]="true">Začni igro</app-button>
+    </a>
+    <p class="namig">Za začetek rabiš vsaj 3 igralce.</p>
+  </app-panel>
+</div>
+
+<div class="sank" aria-hidden="true"></div>

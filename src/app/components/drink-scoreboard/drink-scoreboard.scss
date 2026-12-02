@@ -1,21 +1,24 @@
-.lestvica {
-  width: 100%;
-  border-collapse: collapse;
+.pozirki {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 
-  th {
-    text-align: left;
-    color: var(--rumena);
-    border-bottom: 2px solid var(--medenina);
-    padding: 8px;
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 17px;
+    border-bottom: 2px dashed var(--rob);
+
+    &:last-child { border-bottom: 0; }
   }
 
-  td {
-    padding: 8px;
-    border-bottom: 1px solid var(--zelena);
-  }
+  strong { font-size: 20px; }
 
-  td:last-child {
-    font-weight: bold;
-    color: var(--rumena);
-  }
+  // prvi na lestvici je rumen
+  .prvi { color: var(--rumena); }
 }

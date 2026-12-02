@@ -1,5 +1,122 @@
-:host {
+.domov {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+// Levo: police s steklenicami
+.police {
+  position: relative;
+  flex: 1 1 520px;
+  min-width: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 48px 32px 0;
+  background: var(--zelena-svetla);
+  border-right: 3px solid var(--crna);
+
+  svg {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+  }
+
+  // tabla "Runda" z dvojnim okvirjem, rahlo zasukana
+  .tabla {
+    position: absolute;
+    top: 56px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+    padding: 12px 36px 8px;
+    background: var(--zelena);
+    border: 3px solid var(--medenina);
+    border-radius: 14px;
+    box-shadow: 0 0 0 6px var(--zelena), 0 0 0 8px var(--medenina);
+
+    h1 {
+      margin: 0;
+      font-family: 'Rye', serif;
+      font-weight: 400;
+      font-size: 88px;
+      line-height: 1;
+      color: var(--rumena);
+    }
+  }
+}
+
+// Desno: vstop v igro
+.vstop {
+  flex: 1 1 420px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  justify-content: center;
+  gap: 22px;
+  padding: 56px 64px;
+
+  // vsi elementi so široki največ 480px
+  > * { max-width: 480px; }
+
+  h2 {
+    margin: 0;
+    max-width: 520px;
+    font-size: 40px;
+    line-height: 1.15;
+    font-weight: 700;
+  }
+
+  .opis {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--besedilo-mehko);
+  }
+
+  app-room-code-input { margin-top: 8px; }
+
+  .gostitelj {
+    margin: 0;
+    font-size: 15px;
+    color: var(--besedilo-mehko);
+
+    a { font-weight: 700; }
+  }
+}
+
+// Telefon: police zgoraj, tabla na spodnjem robu polic
+@media (max-width: 700px) {
+  .police {
+    flex-basis: 100%;
+    padding: 0;
+    border-right: 0;
+    border-bottom: 3px solid var(--crna);
+
+    .tabla {
+      top: auto;
+      bottom: -36px;
+      padding: 10px 28px 6px;
+
+      h1 { font-size: 64px; }
+    }
+  }
+
+  .vstop {
+    padding: 64px 24px 28px;
+    gap: 18px;
+
+    h2 {
+      font-size: 26px;
+      text-align: center;
+    }
+
+    .opis {
+      font-size: 17px;
+      text-align: center;
+    }
+
+    .gostitelj { text-align: center; }
+  }
 }

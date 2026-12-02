@@ -1,1 +1,29 @@
-<p>play works!</p>
+<!-- Vrstica z igro in kodo sobe -->
+<div class="info">
+  <span>Maturantski izlet · Runda 3 od 12</span>
+  <div class="koda">
+    <span class="oznaka-polja">Koda sobe</span>
+    <span class="vrednost">K7QX</span>
+  </div>
+</div>
+
+<div class="stran igra">
+  <section class="vprasanje">
+    <app-question-card predloga="Kdo bi najverjetneje" besedilo="… se zaljubil v natakarja v hotelu?"></app-question-card>
+
+    <p class="stanje">Glasujte na svojem telefonu. <strong>4 od 6</strong> je že glasovalo.</p>
+
+    <app-player-list vrsta="glasovanje"></app-player-list>
+
+    <a class="povezava" routerLink="/soba/K7QX/rezultat">
+      <app-button velikost="velik">Razkrij rezultat</app-button>
+    </a>
+  </section>
+
+  <app-panel class="stranski" naslov="Požirki">
+    <app-drink-scoreboard></app-drink-scoreboard>
+    <a class="konec" routerLink="/">Končaj igro</a>
+  </app-panel>
+</div>
+
+<div class="sank" aria-hidden="true"></div>

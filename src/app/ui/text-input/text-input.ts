@@ -7,6 +7,7 @@ import { Component, input } from '@angular/core';
 })
 export class TextInput {
   oznaka = input('');
-  tip = input('text');      // text, password, email
+  tip = input('text');      // text, password, email, search
   namig = input('');        // placeholder
+  vrednost = input('');     // začetna vrednost
 }

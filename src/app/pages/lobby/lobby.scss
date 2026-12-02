@@ -1,0 +1,104 @@
+.cakalnica {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  padding-top: 40px;
+}
+
+// Levo: velika koda sobe
+.koda {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+
+  .navodilo {
+    margin: 0;
+    font-size: 18px;
+    color: var(--besedilo-mehko);
+
+    strong { color: var(--krem); }
+  }
+
+  // kremna tabla z dvojnim okvirjem
+  .tabla {
+    margin: 14px 0 10px 12px;
+    padding: 18px 40px;
+    font-family: 'Rye', serif;
+    font-size: 96px;
+    line-height: 1;
+    letter-spacing: 12px;
+    background: var(--krem);
+    color: var(--zelena);
+    border: 3px solid var(--crna);
+    border-radius: 16px;
+    box-shadow: 0 0 0 8px var(--zelena), 0 0 0 11px var(--medenina);
+    transform: rotate(-2deg);
+  }
+
+  .igra {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 14px;
+
+    .ime {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .opis {
+      font-size: 16px;
+      color: var(--besedilo-mehko);
+    }
+  }
+}
+
+// Desno: igralci
+// <app-panel class="miza">
+.miza {
+  flex: 1 1 380px;
+  min-width: 0;
+
+  .naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+
+    h1 {
+      margin: 0;
+      font-family: 'Rye', serif;
+      font-weight: 400;
+      font-size: 28px;
+      color: var(--rumena);
+    }
+
+    span {
+      font-size: 16px;
+      color: var(--besedilo-mehko);
+    }
+  }
+
+  .povezava { margin-top: 8px; }
+
+  .namig {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+    color: var(--sivo);
+  }
+}
+
+@media (max-width: 700px) {
+  .cakalnica { padding-top: 24px; }
+
+  .koda .tabla {
+    padding: 14px 24px;
+    font-size: 64px;
+    letter-spacing: 8px;
+  }
+}

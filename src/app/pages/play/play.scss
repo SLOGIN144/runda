@@ -1,0 +1,75 @@
+// Vrstica pod glavo: igra, runda in koda sobe
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 48px;
+  font-size: 16px;
+  color: var(--besedilo-mehko);
+  background: var(--zelena-temna);
+  border-bottom: 3px solid var(--crna);
+
+  .koda {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .vrednost {
+    padding: 4px 12px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    background: var(--krem);
+    color: var(--zelena);
+    border: 3px solid var(--crna);
+    border-radius: 8px;
+  }
+}
+
+.igra {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 36px;
+  padding-top: 40px;
+}
+
+// Levo: vprašanje
+.vprasanje {
+  flex: 999 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+
+  app-question-card { width: 100%; }
+
+  .stanje {
+    margin: 8px 0 0;
+    font-size: 18px;
+    text-align: center;
+    color: var(--besedilo-mehko);
+
+    strong { color: var(--rumena); }
+  }
+}
+
+// Desno: <app-panel> s požirki
+.stranski {
+  flex: 1 1 260px;
+  min-width: 0;
+
+  .konec {
+    font-size: 15px;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 700px) {
+  .info { padding: 10px 16px; }
+}

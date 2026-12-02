@@ -1,1 +1,83 @@
-<p>admin works!</p>
+<div class="admin">
+
+  <!-- Stranski meni -->
+  <nav class="meni">
+    <span class="znacka">Admin</span>
+    <a href="#">Pregled</a>
+    <a href="#" class="aktivna">Vprašanja</a>
+    <a href="#">Igre</a>
+    <a href="#">Uporabniki</a>
+  </nav>
+
+  <div class="glavni">
+    <div class="statistika">
+      <app-stat-card oznaka="Uporabniki" stevilka="128"></app-stat-card>
+      <app-stat-card oznaka="Igre" stevilka="342"></app-stat-card>
+      <app-stat-card oznaka="Vprašanja" stevilka="2.140"></app-stat-card>
+      <app-stat-card oznaka="Aktivne sobe" stevilka="7"></app-stat-card>
+    </div>
+
+    <div class="naslov">
+      <div>
+        <h1>Vprašanja uporabnikov</h1>
+        <p class="namig">Vprašanja pišejo uporabniki sami. Admin lahko neprimerna skrije ali izbriše.</p>
+      </div>
+      <label for="filter" class="skrito">Išči vprašanja</label>
+      <input id="filter" type="search" placeholder="Išči …">
+    </div>
+
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Besedilo</th>
+            <th>Predloga</th>
+            <th>Divjost</th>
+            <th>Igra</th>
+            <th>Avtor</th>
+            <th><span class="skrito">Dejanja</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>101</td>
+            <td>… pozabil potni list doma?</td>
+            <td>Kdo bi najverjetneje</td>
+            <td>Mild</td>
+            <td>Maturantski izlet</td>
+            <td>filip_v</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+          <tr>
+            <td>102</td>
+            <td>Povej, koga v tej sobi bi poljubil.</td>
+            <td>Resnica ali izziv</td>
+            <td>Spicy</td>
+            <td>Rojstni dan pri Maji</td>
+            <td>filip_v</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+          <tr>
+            <td>103</td>
+            <td>… zaspal na javnem prevozu.</td>
+            <td>Še nikoli nisem</td>
+            <td>Mild</td>
+            <td>Brucovanje 2026</td>
+            <td>tina_k</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+          <tr>
+            <td>104</td>
+            <td>Pošlji zadnjo fotko v galeriji v skupino.</td>
+            <td>Resnica ali izziv</td>
+            <td>Extreme</td>
+            <td>Brez milosti</td>
+            <td>luka99</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,14 +1,27 @@
 .oznaka {
   display: inline-block;
-  padding: 4px 10px;
+  padding: 2px 10px;
   border: 2px solid var(--crna);
   border-radius: 999px;
-  font-size: 13px;
-  font-weight: bold;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
 
-  &.mild    { background: #8DB580; color: var(--crna); }
-  &.spicy   { background: var(--rumena); color: var(--crna); }
-  &.extreme { background: var(--opeka); color: var(--krem); }
-  &.javna   { background: var(--krem); color: var(--crna); }
-  &.zasebna { background: var(--crna); color: var(--krem); }
+  // javna / zasebna igra
+  &.javna   { background: var(--rumena); color: var(--zelena); }
+  &.zasebna { background: transparent; color: var(--rjava); border-color: var(--rjava); }
+
+  // divjost vprašanja (na kremni podlagi)
+  &.mild,
+  &.spicy,
+  &.extreme {
+    padding: 3px 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: transparent;
+  }
+
+  &.mild    { color: #5A4632; border-color: #5A4632; }
+  &.spicy   { color: var(--opeka-temna); border-color: var(--opeka-temna); }
+  &.extreme { color: var(--krem-svetla); background: var(--opeka-temna); border-color: var(--opeka-temna); }
 }

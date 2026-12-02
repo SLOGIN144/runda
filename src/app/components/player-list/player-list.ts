@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-player-list',
@@ -7,5 +7,7 @@ import { Component } from '@angular/core';
   styleUrl: './player-list.scss',
 })
 export class PlayerList {
-
+  // 'ploscice' = kremne ploščice v čakalnici
+  // 'glasovanje' = zaobljene oznake med igro (kdo je že glasoval)
+  vrsta = input('ploscice');
 }

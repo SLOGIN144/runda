@@ -1,15 +1,28 @@
 .glava {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
   align-items: center;
-  padding: 16px 32px;
-  border-bottom: 4px solid var(--medenina);
-  background: var(--zelena-svetla);
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 48px;
+  background: var(--zelena-temna);
+  border-bottom: 3px solid var(--crna);
 
   .logo {
     font-family: 'Rye', serif;
-    font-size: 36px;
+    font-size: 28px;
     color: var(--rumena);
-    text-shadow: 3px 3px 0 var(--crna);
+    text-decoration: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .glava {
+    gap: 8px 16px;
+    padding: 14px 16px;
+
+    .logo {
+      font-size: 24px;
+    }
   }
 }

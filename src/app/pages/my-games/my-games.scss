@@ -1,0 +1,46 @@
+.stran {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.glava {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+
+  h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+  }
+}
+
+// Gumbi v kartici si delijo širino
+app-game-card a {
+  flex: 1;
+}
+
+// Črtkana kartica "Ustvari novo igro"
+.nova {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--besedilo-mehko);
+  border: 3px dashed var(--rob-svetel);
+  border-radius: 14px;
+
+  .plus {
+    font-family: 'Rye', serif;
+    font-size: 40px;
+    line-height: 1;
+    color: var(--medenina);
+  }
+}

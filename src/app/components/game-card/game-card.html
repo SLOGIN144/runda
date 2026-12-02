@@ -1,12 +1,13 @@
 <article class="kartica">
-  <h3>{{ ime() }}</h3>
-  <p class="predloga">{{ predloga() }}</p>
-  <div class="oznake">
-    <app-badge [vrsta]="divjost()">{{ divjost() }}</app-badge>
-    <span>{{ steviloVprasanj() }} vprašanj</span>
+  <div class="vrh">
+    <span class="predloga">{{ predloga() }}</span>
+    <!-- sem pride značka (Javna / Zasebna), če jo podamo -->
+    <ng-content select="app-badge"></ng-content>
   </div>
+  <h2>{{ ime() }}</h2>
+  <p class="opis">{{ opis() }}</p>
   <div class="gumbi">
-    <app-button>Igraj</app-button>
-    <app-button vrsta="obroba">Uredi</app-button>
+    <!-- sem pridejo gumbi -->
+    <ng-content></ng-content>
   </div>
 </article>

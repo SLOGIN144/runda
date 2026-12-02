@@ -1,4 +1,4 @@
-<div class="vprasanje">
-  <span class="stevilka">Vprašanje {{ stevilka() }}</span>
-  <p>{{ besedilo() }}</p>
+<div class="vprasanje" [class.majhna]="majhna()">
+  <p class="predloga">{{ predloga() }}</p>
+  <p class="besedilo">{{ besedilo() }}</p>
 </div>

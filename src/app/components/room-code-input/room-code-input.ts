@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { TextInput } from '../../ui/text-input/text-input';
+import { RouterLink } from '@angular/router';
 import { Button } from '../../ui/button/button';
 
 @Component({
   selector: 'app-room-code-input',
-  imports: [TextInput, Button],
+  imports: [RouterLink, Button],
   templateUrl: './room-code-input.html',
   styleUrl: './room-code-input.scss',
 })

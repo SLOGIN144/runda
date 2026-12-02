@@ -1,19 +1,19 @@
 .polje {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  margin-bottom: 16px;
+  gap: 8px;
 
-  span { font-weight: bold; }
+  // .oznaka-polja je skupni razred v styles.scss
 
   input {
+    height: 52px;
+    padding: 0 14px;
     font-family: 'Bitter', serif;
-    font-size: 16px;
-    padding: 10px 14px;
+    font-size: 17px;
     background: var(--krem);
-    color: var(--crna);
+    color: var(--zelena);
     border: 3px solid var(--crna);
-    border-radius: 8px;
+    border-radius: 10px;
 
     &:focus { outline: 3px solid var(--rumena); }
   }

@@ -1,22 +1,46 @@
 .vrstica {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  margin-bottom: 8px;
-  background: var(--zelena);
-  border: 2px solid var(--crna);
-  border-radius: 8px;
+  gap: 14px;
+  padding: 12px 12px 12px 16px;
+  list-style: none;
+  background: var(--krem);
+  color: var(--zelena);
+  border: 3px solid var(--crna);
+  border-radius: 10px;
+
+  .stevilka {
+    width: 28px;
+    font-family: 'Rye', serif;
+    font-size: 20px;
+    color: var(--opeka);
+  }
 
   .besedilo {
     flex: 1;
+    min-width: 0;
+    font-size: 17px;
   }
 
   .brisi {
-    background: none;
-    border: none;
-    color: var(--opeka);
-    font-size: 18px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--zelena);
+    border: 0;
     cursor: pointer;
+  }
+}
+
+@media (max-width: 700px) {
+  .vrstica {
+    gap: 8px;
+    padding-left: 12px;
+
+    .stevilka { width: 18px; }
+    .besedilo { font-size: 15px; }
   }
 }

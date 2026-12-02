@@ -1,16 +1,53 @@
 .gumb {
+  height: 52px;
+  padding: 0 22px;
   font-family: 'Bitter', serif;
-  font-weight: bold;
-  font-size: 16px;
-  padding: 12px 24px;
+  font-size: 17px;
+  font-weight: 700;
   border: 3px solid var(--crna);
-  border-radius: 8px;
-  box-shadow: 4px 4px 0 var(--crna);
+  border-radius: 10px;
+  box-shadow: 0 4px 0 var(--crna);
   cursor: pointer;
 
-  &:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--crna); }
+  &:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 var(--crna);
+  }
 
-  &.glavni { background: var(--rumena); color: var(--crna); }
-  &.opeka  { background: var(--opeka); color: var(--krem); }
-  &.obroba { background: transparent; color: var(--krem); border-color: var(--medenina); }
+  // barve
+  &.glavni { background: var(--rumena); color: var(--zelena); }
+  &.opeka  { background: var(--opeka); color: var(--krem-svetla); }
+
+  &.obroba {
+    background: transparent;
+    color: var(--krem);
+    border: 2px solid var(--medenina);
+    box-shadow: none;
+  }
+
+  &.temna {
+    background: transparent;
+    color: var(--zelena);
+    border: 2px solid var(--zelena);
+    box-shadow: none;
+  }
+
+  // velikosti
+  &.velik {
+    height: 60px;
+    padding: 0 32px;
+    font-size: 19px;
+  }
+
+  &.mal {
+    height: 46px;
+    padding: 0 16px;
+    font-size: 16px;
+    box-shadow: none;
+  }
+
+  &.siroko { width: 100%; }
 }
+
+// Ko je siroko = true, je tudi <app-button> čez vso širino
+:host(.siroko) { display: block; }

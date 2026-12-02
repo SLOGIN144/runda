@@ -1,0 +1,138 @@
+// Vrstica pod glavo: igra, runda in koda sobe
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 48px;
+  font-size: 16px;
+  color: var(--besedilo-mehko);
+  background: var(--zelena-temna);
+  border-bottom: 3px solid var(--crna);
+
+  .vrednost {
+    padding: 4px 12px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    background: var(--krem);
+    color: var(--zelena);
+    border: 3px solid var(--crna);
+    border-radius: 8px;
+  }
+}
+
+.rezultat {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+// Levo: kdo pije
+.zmagovalec {
+  flex: 1 1 440px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+
+  .vprasanje {
+    margin: 0;
+    font-size: 17px;
+    color: var(--besedilo-mehko);
+  }
+
+  .oznaka-polja {
+    margin: 8px 0 0;
+    font-size: 14px;
+    letter-spacing: 3px;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: 'Rye', serif;
+    font-weight: 400;
+    font-size: 120px;
+    line-height: 1;
+    color: var(--rumena);
+  }
+
+  // opečnata nalepka "pije 2 požirka"
+  .pije {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 10px;
+    padding: 14px 22px;
+    font-size: 26px;
+    font-weight: 700;
+    background: var(--opeka);
+    color: var(--krem-svetla);
+    border: 3px solid var(--crna);
+    border-radius: 12px;
+    box-shadow: 0 5px 0 var(--crna);
+    transform: rotate(-2deg);
+  }
+}
+
+// Desno: <app-panel> z glasovi
+.glasovi {
+  flex: 1 1 380px;
+  min-width: 0;
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .glas {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    .vrstica {
+      display: flex;
+      justify-content: space-between;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .trak {
+      height: 18px;
+      background: var(--zelena);
+      border: 2px solid var(--crna);
+      border-radius: 6px;
+    }
+
+    .polnilo {
+      height: 100%;
+      background: var(--medenina);
+      border-radius: 3px;
+    }
+
+    // največ glasov: rumen trak
+    &.prvi {
+      .vrstica { font-weight: 700; }
+      .polnilo { background: var(--rumena); }
+    }
+  }
+
+  .namig {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: var(--sivo);
+  }
+
+  .povezava { margin-top: 8px; }
+}
+
+@media (max-width: 700px) {
+  .info { padding: 10px 16px; }
+
+  .zmagovalec h1 { font-size: 88px; }
+}

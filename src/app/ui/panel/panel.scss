@@ -1,10 +1,25 @@
+:host {
+  display: block;
+}
+
 .panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
   background: var(--zelena-svetla);
   border: 3px solid var(--crna);
-  border-radius: 12px;
-  box-shadow: 6px 6px 0 var(--crna);
-  padding: 24px;
-  margin-bottom: 24px;
+  border-radius: 14px;
 
-  h2 { margin-top: 0; }
+  h2 {
+    margin: 0;
+    font-family: 'Rye', serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--rumena);
+
+    // brez naslova h2 ne zavzame prostora
+    &:empty { display: none; }
+  }
 }

@@ -1,5 +1,11 @@
-<div class="vrstica">
-  <app-badge [vrsta]="divjost()">{{ divjost() }}</app-badge>
+<li class="vrstica">
+  <span class="stevilka">{{ stevilka() }}</span>
   <span class="besedilo">{{ besedilo() }}</span>
-  <button class="brisi" title="Izbriši">✕</button>
-</div>
+  <app-badge [vrsta]="divjost()">{{ divjost() }}</app-badge>
+  <button type="button" class="brisi" [attr.aria-label]="'Izbriši vprašanje ' + stevilka()">
+    <!-- ikona koša -->
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path>
+    </svg>
+  </button>
+</li>

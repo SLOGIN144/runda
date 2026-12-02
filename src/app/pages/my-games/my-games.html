@@ -1,1 +1,34 @@
-<p>my-games works!</p>
+<div class="stran">
+  <div class="glava">
+    <h1>Moje igre</h1>
+    <a class="povezava" routerLink="/igra/1/uredi">
+      <app-button>+ Nova igra</app-button>
+    </a>
+  </div>
+
+  <div class="mreza">
+    <app-game-card predloga="Kdo bi najverjetneje" ime="Maturantski izlet" opis="24 vprašanj · Spicy">
+      <app-badge vrsta="javna">Javna</app-badge>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/1/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+    </app-game-card>
+
+    <app-game-card predloga="Resnica ali izziv" ime="Rojstni dan pri Maji" opis="31 vprašanj · Extreme">
+      <app-badge vrsta="zasebna">Zasebna</app-badge>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/2/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+    </app-game-card>
+
+    <app-game-card predloga="Še nikoli nisem" ime="Petek po testu" opis="12 vprašanj · Mild">
+      <app-badge vrsta="zasebna">Zasebna</app-badge>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/3/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+    </app-game-card>
+
+    <!-- prazna kartica za novo igro -->
+    <a class="nova povezava" routerLink="/igra/1/uredi">
+      <span class="plus">+</span>
+      Ustvari novo igro
+    </a>
+  </div>
+</div>

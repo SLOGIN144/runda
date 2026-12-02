@@ -1,22 +1,70 @@
-.igralci {
-  list-style: none;
-  padding: 0;
+ul {
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+// Čakalnica: kremne ploščice v dveh stolpcih
+.ploscice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 
   li {
-    padding: 8px 14px;
+    padding: 12px 14px;
+    font-size: 18px;
+    font-weight: 700;
     background: var(--krem);
-    color: var(--crna);
-    border: 2px solid var(--crna);
-    border-radius: 999px;
-    font-weight: bold;
+    color: var(--zelena);
+    border: 3px solid var(--crna);
+    border-radius: 10px;
   }
 
   .gostitelj {
     font-size: 12px;
-    color: var(--opeka);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--opeka-temna);
+  }
+
+  .caka {
+    font-size: 16px;
+    font-weight: 400;
+    background: transparent;
+    color: var(--sivo);
+    border: 2px dashed var(--rob-svetel);
+  }
+}
+
+// Igra: zaobljene oznake s kljukico
+.glasovi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    background: var(--zelena-svetla);
+    border: 2px solid var(--medenina);
+    border-radius: 999px;
+
+    svg { color: var(--rumena); }
+  }
+
+  .caka {
+    font-weight: 400;
+    background: transparent;
+    color: var(--sivo);
+    border: 2px dashed var(--rob-svetel);
   }
 }

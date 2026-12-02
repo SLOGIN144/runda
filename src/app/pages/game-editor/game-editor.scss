@@ -1,0 +1,181 @@
+.stran {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.glava {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+
+  .nazaj {
+    font-size: 14px;
+    color: var(--besedilo-mehko);
+  }
+
+  h1 {
+    margin: 6px 0 0;
+    font-size: 36px;
+    font-weight: 700;
+  }
+}
+
+.stolpca {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+// Levo: <app-panel> z nastavitvami
+.nastavitve {
+  flex: 1 1 380px;
+  min-width: 0;
+
+  .polja {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .skupina {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  // črtkana črta nad skupino
+  .locena {
+    padding-top: 16px;
+    border-top: 2px dashed var(--rob);
+  }
+
+  .predloge {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    button {
+      min-height: 48px;
+      padding: 10px 14px;
+      text-align: left;
+      font-family: 'Bitter', serif;
+      font-size: 16px;
+      font-weight: 600;
+      background: var(--zelena);
+      color: var(--krem);
+      border: 2px solid var(--rob);
+      border-radius: 10px;
+      cursor: pointer;
+
+      &.izbrana {
+        font-weight: 700;
+        background: var(--rumena);
+        color: var(--zelena);
+        border: 3px solid var(--crna);
+      }
+    }
+  }
+
+  .pravilo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 16px;
+  }
+
+  .stevilo {
+    width: 72px;
+    height: 44px;
+    font-family: 'Bitter', serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    background: var(--krem);
+    color: var(--zelena);
+    border: 3px solid var(--crna);
+    border-radius: 8px;
+  }
+
+  input[type="checkbox"] {
+    width: 26px;
+    height: 26px;
+    accent-color: var(--rumena);
+  }
+
+  .namig {
+    display: block;
+    font-size: 13px;
+    color: var(--sivo);
+  }
+}
+
+// Desno: seznam vprašanj
+.vprasanja {
+  flex: 999 1 520px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  .naslov {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+
+    h2 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+
+      span {
+        font-weight: 400;
+        color: var(--sivo);
+      }
+    }
+  }
+
+  .namig {
+    font-size: 14px;
+    color: var(--sivo);
+  }
+
+  .dodaj {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .vrsta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    input {
+      flex: 1 1 300px;
+      min-width: 0;
+      height: 54px;
+      padding: 0 16px;
+      font-family: 'Bitter', serif;
+      font-size: 17px;
+      background: var(--krem);
+      color: var(--zelena);
+      border: 3px solid var(--crna);
+      border-radius: 10px;
+    }
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
