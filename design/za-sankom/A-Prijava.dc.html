@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Runda – prijava in registracija</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Bitter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#EFE3C8}a:hover{color:#FFF6E0}
+</style>
+</helmet>
+<div style="min-height: 800px; box-sizing: border-box; background: #1E2B23; font-family: 'Bitter', Georgia, serif; color: #EFE3C8; display: flex; flex-direction: column">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 48px; border-bottom: 3px solid #121A15; background: #18231C">
+<span style="font-family: 'Rye', serif; font-size: 28px; color: #F2C14E">Runda</span>
+<a href="#domov" style="font-size: 16px; font-weight: 600; padding: 10px 12px">← Nazaj domov</a>
+</header>
+
+<main style="flex: 1; display: flex; align-items: center; justify-content: center; padding: 48px 24px; box-sizing: border-box">
+<div style="width: 100%; max-width: 460px; background: #2A3A2F; border: 3px solid #121A15; border-radius: 16px; box-shadow: 0 0 0 7px #1E2B23, 0 0 0 10px #C8963E; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; background: #1E2B23; border: 2px solid #121A15; border-radius: 12px; padding: 4px">
+<button type="button" style="height: 46px; background: #F2C14E; color: #1E2B23; border: 0; border-radius: 9px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Prijava</button>
+<button type="button" style="height: 46px; background: transparent; color: #EFE3C8; border: 0; border-radius: 9px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 600; cursor: pointer">Registracija</button>
+</div>
+
+<h1 style="margin: 4px 0 0; font-family: 'Rye', serif; font-weight: 400; font-size: 34px; color: #F2C14E; text-align: center">Dobrodošel nazaj</h1>
+<p style="margin: 0; text-align: center; font-size: 15px; color: #D9CDB2">Prijava je za gostitelje, ki ustvarjajo in shranjujejo svoje igre. Za igranje računa ne rabiš.</p>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="email" style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #C8963E">Email</label>
+<input id="email" type="email" placeholder="ime@primer.si" style="height: 52px; box-sizing: border-box; background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 0 14px; font-family: 'Bitter', serif; font-size: 17px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="geslo" style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #C8963E">Geslo</label>
+<input id="geslo" type="password" value="geslo123" style="height: 52px; box-sizing: border-box; background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 0 14px; font-family: 'Bitter', serif; font-size: 17px">
+</div>
+
+<button type="button" style="height: 58px; margin-top: 6px; background: #F2C14E; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; box-shadow: 0 4px 0 #121A15; font-family: 'Bitter', serif; font-size: 18px; font-weight: 700; cursor: pointer">Prijavi se</button>
+<a href="#pozabljeno" style="text-align: center; font-size: 15px">Pozabljeno geslo?</a>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

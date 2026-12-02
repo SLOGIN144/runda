@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Runda – moje igre</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Bitter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#EFE3C8}a:hover{color:#FFF6E0}
+</style>
+</helmet>
+<div style="min-height: 800px; box-sizing: border-box; background: #1E2B23; font-family: 'Bitter', Georgia, serif; color: #EFE3C8; display: flex; flex-direction: column">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 48px; border-bottom: 3px solid #121A15; background: #18231C">
+<span style="font-family: 'Rye', serif; font-size: 28px; color: #F2C14E">Runda</span>
+<nav style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap">
+<a href="#moje" style="font-size: 16px; font-weight: 700; text-decoration: none; padding: 10px 12px; border-bottom: 3px solid #C8963E">Moje igre</a>
+<a href="#raziskuj" style="font-size: 16px; font-weight: 600; text-decoration: none; padding: 10px 12px">Raziskuj</a>
+<a href="#zgodovina" style="font-size: 16px; font-weight: 600; text-decoration: none; padding: 10px 12px">Zgodovina</a>
+<span style="font-size: 15px; color: #D9CDB2; padding: 10px 0 10px 12px; border-left: 2px solid #3F5244">filip_v</span>
+<a href="#odjava" style="font-size: 15px; font-weight: 600; padding: 10px 6px">Odjava</a>
+</nav>
+</header>
+
+<main style="flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 36px 48px 48px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<h1 style="margin: 0; font-size: 36px; font-weight: 700">Moje igre</h1>
+<button type="button" style="height: 52px; padding: 0 22px; background: #F2C14E; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; box-shadow: 0 4px 0 #121A15; font-family: 'Bitter', serif; font-size: 17px; font-weight: 700; cursor: pointer">+ Nova igra</button>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px">
+
+<article style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 14px; box-shadow: 0 6px 0 #121A15; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #8A3B2A">Kdo bi najverjetneje</span>
+<span style="font-size: 12px; font-weight: 700; color: #1E2B23; background: #F2C14E; border: 2px solid #121A15; border-radius: 999px; padding: 2px 10px">Javna</span>
+</div>
+<h2 style="margin: 0; font-size: 24px; font-weight: 700">Maturantski izlet</h2>
+<p style="margin: 0; font-size: 15px; color: #4A4234">24 vprašanj · Spicy</p>
+<div style="display: flex; gap: 8px; margin-top: 4px">
+<button type="button" style="flex: 1; height: 46px; background: #B86A55; color: #FFF6E0; border: 3px solid #121A15; border-radius: 10px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Igraj</button>
+<button type="button" style="flex: 1; height: 46px; background: transparent; color: #1E2B23; border: 2px solid #1E2B23; border-radius: 10px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Uredi</button>
+</div>
+</article>
+
+<article style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 14px; box-shadow: 0 6px 0 #121A15; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #8A3B2A">Resnica ali izziv</span>
+<span style="font-size: 12px; font-weight: 700; color: #4A4234; border: 2px solid #4A4234; border-radius: 999px; padding: 2px 10px">Zasebna</span>
+</div>
+<h2 style="margin: 0; font-size: 24px; font-weight: 700">Rojstni dan pri Maji</h2>
+<p style="margin: 0; font-size: 15px; color: #4A4234">31 vprašanj · Extreme</p>
+<div style="display: flex; gap: 8px; margin-top: 4px">
+<button type="button" style="flex: 1; height: 46px; background: #B86A55; color: #FFF6E0; border: 3px solid #121A15; border-radius: 10px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Igraj</button>
+<button type="button" style="flex: 1; height: 46px; background: transparent; color: #1E2B23; border: 2px solid #1E2B23; border-radius: 10px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Uredi</button>
+</div>
+</article>
+
+<article style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 14px; box-shadow: 0 6px 0 #121A15; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #8A3B2A">Še nikoli nisem</span>
+<span style="font-size: 12px; font-weight: 700; color: #4A4234; border: 2px solid #4A4234; border-radius: 999px; padding: 2px 10px">Zasebna</span>
+</div>
+<h2 style="margin: 0; font-size: 24px; font-weight: 700">Petek po testu</h2>
+<p style="margin: 0; font-size: 15px; color: #4A4234">12 vprašanj · Mild</p>
+<div style="display: flex; gap: 8px; margin-top: 4px">
+<button type="button" style="flex: 1; height: 46px; background: #B86A55; color: #FFF6E0; border: 3px solid #121A15; border-radius: 10px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Igraj</button>
+<button type="button" style="flex: 1; height: 46px; background: transparent; color: #1E2B23; border: 2px solid #1E2B23; border-radius: 10px; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">Uredi</button>
+</div>
+</article>
+
+<button type="button" style="min-height: 210px; background: transparent; color: #D9CDB2; border: 3px dashed #5B6E5E; border-radius: 14px; font-family: 'Bitter', serif; font-size: 18px; font-weight: 600; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px">
+<span style="font-family: 'Rye', serif; font-size: 40px; color: #C8963E; line-height: 1">+</span>
+Ustvari igro iz predloge
+</button>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

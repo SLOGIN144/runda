@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Runda – rezultat runde</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Bitter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#EFE3C8}a:hover{color:#FFF6E0}
+</style>
+</helmet>
+<div style="min-height: 800px; box-sizing: border-box; background: #1E2B23; font-family: 'Bitter', Georgia, serif; color: #EFE3C8; display: flex; flex-direction: column">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 48px; border-bottom: 3px solid #121A15; background: #18231C">
+<div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap">
+<span style="font-family: 'Rye', serif; font-size: 26px; color: #F2C14E">Runda</span>
+<span style="font-size: 16px; color: #D9CDB2">Maturantski izlet · Runda 3 od 12</span>
+</div>
+<span style="font-size: 24px; font-weight: 700; letter-spacing: 6px; background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 8px; padding: 4px 12px">K7QX</span>
+</header>
+
+<main style="flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 40px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+
+<section style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<p style="margin: 0; font-size: 17px; color: #D9CDB2">… se zaljubil v natakarja v hotelu?</p>
+<p style="margin: 8px 0 0; font-size: 14px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #C8963E">Miza je odločila</p>
+<h1 style="margin: 0; font-family: 'Rye', serif; font-weight: 400; font-size: 120px; line-height: 1; color: #F2C14E">Žan</h1>
+<div style="display: flex; align-items: center; gap: 14px; background: #B86A55; color: #FFF6E0; border: 3px solid #121A15; border-radius: 12px; box-shadow: 0 5px 0 #121A15; padding: 14px 22px; transform: rotate(-2deg); margin-top: 10px">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFF6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.5 17a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1L6 3z"></path><path d="M6.6 9h10.8"></path></svg>
+<span style="font-size: 26px; font-weight: 700">pije 2 požirka</span>
+</div>
+</section>
+
+<section style="flex: 1 1 380px; min-width: 0; background: #2A3A2F; border: 3px solid #121A15; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 700">Glasovi</h2>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 700"><span>Žan</span><span>3</span></div>
+<div style="height: 18px; background: #1E2B23; border: 2px solid #121A15; border-radius: 6px"><div style="width: 60%; height: 100%; background: #F2C14E; border-radius: 3px"></div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 600"><span>Maja</span><span>1</span></div>
+<div style="height: 18px; background: #1E2B23; border: 2px solid #121A15; border-radius: 6px"><div style="width: 20%; height: 100%; background: #C8963E; border-radius: 3px"></div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 600"><span>Luka</span><span>1</span></div>
+<div style="height: 18px; background: #1E2B23; border: 2px solid #121A15; border-radius: 6px"><div style="width: 20%; height: 100%; background: #C8963E; border-radius: 3px"></div></div>
+</div>
+<p style="margin: 4px 0 0; font-size: 14px; color: #A9B3A0">Kdo je glasoval za koga, ostane skrivnost.</p>
+<button type="button" style="height: 60px; margin-top: 8px; background: #F2C14E; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; box-shadow: 0 4px 0 #121A15; font-family: 'Bitter', serif; font-size: 19px; font-weight: 700; cursor: pointer">Naslednje vprašanje</button>
+</section>
+</main>
+<div aria-hidden="true" style="height: 22px; background: #6B4A2E; border-top: 3px solid #121A15"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

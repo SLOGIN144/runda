@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Runda – admin plošča</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Bitter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#EFE3C8}a:hover{color:#FFF6E0}
+</style>
+</helmet>
+<div style="min-height: 900px; box-sizing: border-box; background: #1E2B23; font-family: 'Bitter', Georgia, serif; color: #EFE3C8; display: flex; flex-direction: column">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 32px; border-bottom: 3px solid #121A15; background: #18231C">
+<div style="display: flex; align-items: center; gap: 14px">
+<span style="font-family: 'Rye', serif; font-size: 26px; color: #F2C14E">Runda</span>
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #1E2B23; background: #C8963E; border-radius: 6px; padding: 4px 8px">Admin</span>
+</div>
+<div style="display: flex; gap: 12px; align-items: center">
+<span style="font-size: 15px; color: #D9CDB2">admin</span>
+<a href="#odjava" style="font-size: 15px; font-weight: 600; padding: 10px 6px">Odjava</a>
+</div>
+</header>
+
+<div style="flex: 1; display: flex; flex-wrap: wrap">
+<nav style="flex: 1 1 200px; max-width: 240px; box-sizing: border-box; background: #18231C; border-right: 3px solid #121A15; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+<a href="#pregled" style="font-size: 16px; font-weight: 600; text-decoration: none; padding: 12px 14px; border-radius: 8px">Pregled</a>
+<a href="#vprasanja" style="font-size: 16px; font-weight: 700; text-decoration: none; padding: 12px 14px; border-radius: 8px; background: #2A3A2F; border-left: 4px solid #F2C14E">Vprašanja</a>
+<a href="#igre" style="font-size: 16px; font-weight: 600; text-decoration: none; padding: 12px 14px; border-radius: 8px">Igre</a>
+<a href="#predloge" style="font-size: 16px; font-weight: 600; text-decoration: none; padding: 12px 14px; border-radius: 8px">Predloge</a>
+<a href="#uporabniki" style="font-size: 16px; font-weight: 600; text-decoration: none; padding: 12px 14px; border-radius: 8px">Uporabniki</a>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px">
+<div style="background: #2A3A2F; border: 3px solid #121A15; border-radius: 12px; padding: 16px"><span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #C8963E">Uporabniki</span><span style="font-size: 32px; font-weight: 700">[ŠT.]</span></div>
+<div style="background: #2A3A2F; border: 3px solid #121A15; border-radius: 12px; padding: 16px"><span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #C8963E">Igre</span><span style="font-size: 32px; font-weight: 700">[ŠT.]</span></div>
+<div style="background: #2A3A2F; border: 3px solid #121A15; border-radius: 12px; padding: 16px"><span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #C8963E">Vprašanja</span><span style="font-size: 32px; font-weight: 700">[ŠT.]</span></div>
+<div style="background: #2A3A2F; border: 3px solid #121A15; border-radius: 12px; padding: 16px"><span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #C8963E">Aktivne sobe</span><span style="font-size: 32px; font-weight: 700">[ŠT.]</span></div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<h1 style="margin: 0; font-size: 30px; font-weight: 700">Vprašanja</h1>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<label for="filter" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Išči vprašanja</label>
+<input id="filter" type="search" placeholder="Išči …" style="width: 220px; max-width: 100%; height: 48px; box-sizing: border-box; background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 0 14px; font-family: 'Bitter', serif; font-size: 16px">
+<button type="button" style="height: 48px; padding: 0 18px; background: #F2C14E; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; box-shadow: 0 3px 0 #121A15; font-family: 'Bitter', serif; font-size: 16px; font-weight: 700; cursor: pointer">+ Novo vprašanje</button>
+</div>
+</div>
+
+<div style="overflow-x: auto; border: 3px solid #121A15; border-radius: 12px">
+<table style="width: 100%; min-width: 720px; border-collapse: collapse; background: #EFE3C8; color: #1E2B23; font-size: 15px">
+<thead>
+<tr style="background: #D9C79E; text-align: left">
+<th style="padding: 12px 14px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase">ID</th>
+<th style="padding: 12px 14px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase">Besedilo</th>
+<th style="padding: 12px 14px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase">Predloga</th>
+<th style="padding: 12px 14px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase">Divjost</th>
+<th style="padding: 12px 14px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase">Igra</th>
+<th style="padding: 12px 14px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Dejanja</span></th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-top: 2px solid #C9B892"><td style="padding: 12px 14px">101</td><td style="padding: 12px 14px">… pozabil potni list doma?</td><td style="padding: 12px 14px">Kdo bi najverjetneje</td><td style="padding: 12px 14px">Mild</td><td style="padding: 12px 14px">Uradna</td><td style="padding: 8px 14px; white-space: nowrap"><a href="#uredi" style="color: #1E2B23; font-weight: 700; padding: 8px">Uredi</a><a href="#izbrisi" style="color: #8A3B2A; font-weight: 700; padding: 8px">Izbriši</a></td></tr>
+<tr style="border-top: 2px solid #C9B892"><td style="padding: 12px 14px">102</td><td style="padding: 12px 14px">Povej, koga v tej sobi bi poljubil.</td><td style="padding: 12px 14px">Resnica ali izziv</td><td style="padding: 12px 14px">Spicy</td><td style="padding: 12px 14px">Uradna</td><td style="padding: 8px 14px; white-space: nowrap"><a href="#uredi" style="color: #1E2B23; font-weight: 700; padding: 8px">Uredi</a><a href="#izbrisi" style="color: #8A3B2A; font-weight: 700; padding: 8px">Izbriši</a></td></tr>
+<tr style="border-top: 2px solid #C9B892"><td style="padding: 12px 14px">103</td><td style="padding: 12px 14px">… zaspal na javnem prevozu.</td><td style="padding: 12px 14px">Še nikoli nisem</td><td style="padding: 12px 14px">Mild</td><td style="padding: 12px 14px">Brucovanje 2026</td><td style="padding: 8px 14px; white-space: nowrap"><a href="#uredi" style="color: #1E2B23; font-weight: 700; padding: 8px">Uredi</a><a href="#izbrisi" style="color: #8A3B2A; font-weight: 700; padding: 8px">Izbriši</a></td></tr>
+<tr style="border-top: 2px solid #C9B892"><td style="padding: 12px 14px">104</td><td style="padding: 12px 14px">Pošlji zadnjo fotko v galeriji v skupino.</td><td style="padding: 12px 14px">Resnica ali izziv</td><td style="padding: 12px 14px">Extreme</td><td style="padding: 12px 14px">Brez milosti</td><td style="padding: 8px 14px; white-space: nowrap"><a href="#uredi" style="color: #1E2B23; font-weight: 700; padding: 8px">Uredi</a><a href="#izbrisi" style="color: #8A3B2A; font-weight: 700; padding: 8px">Izbriši</a></td></tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

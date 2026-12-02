@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Runda – čakalnica</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Bitter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#EFE3C8}a:hover{color:#FFF6E0}
+</style>
+</helmet>
+<div style="min-height: 800px; box-sizing: border-box; background: #1E2B23; font-family: 'Bitter', Georgia, serif; color: #EFE3C8; display: flex; flex-direction: column">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 48px; border-bottom: 3px solid #121A15; background: #18231C">
+<span style="font-family: 'Rye', serif; font-size: 26px; color: #F2C14E">Runda</span>
+<a href="#zapri" style="font-size: 15px; font-weight: 600; padding: 10px 6px">Zapri sobo</a>
+</header>
+
+<main style="flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 40px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+
+<section style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<p style="margin: 0; font-size: 18px; color: #D9CDB2">Odpri <strong style="color: #EFE3C8">[NASLOV STRANI]</strong> na telefonu in vpiši kodo:</p>
+<div style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 16px; box-shadow: 0 0 0 8px #1E2B23, 0 0 0 11px #C8963E; padding: 18px 40px; transform: rotate(-2deg); margin: 14px 0 10px 12px">
+<span style="font-family: 'Rye', serif; font-size: 96px; line-height: 1; letter-spacing: 12px">K7QX</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; margin-top: 14px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #C8963E">Igra</span>
+<span style="font-size: 26px; font-weight: 700">Maturantski izlet</span>
+<span style="font-size: 16px; color: #D9CDB2">Kdo bi najverjetneje · Spicy · 12 rund</span>
+</div>
+</section>
+
+<section style="flex: 1 1 380px; min-width: 0; background: #2A3A2F; border: 3px solid #121A15; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline">
+<h1 style="margin: 0; font-family: 'Rye', serif; font-weight: 400; font-size: 28px; color: #F2C14E">Za mizo</h1>
+<span style="font-size: 16px; color: #D9CDB2">5 igralcev</span>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<li style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 12px 14px; font-size: 18px; font-weight: 700">Filip <span style="font-size: 12px; font-weight: 700; color: #8A3B2A; text-transform: uppercase; letter-spacing: 1px">gostitelj</span></li>
+<li style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 12px 14px; font-size: 18px; font-weight: 700">Ana</li>
+<li style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 12px 14px; font-size: 18px; font-weight: 700">Žan</li>
+<li style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 12px 14px; font-size: 18px; font-weight: 700">Maja</li>
+<li style="background: #EFE3C8; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; padding: 12px 14px; font-size: 18px; font-weight: 700">Luka</li>
+<li style="background: transparent; color: #A9B3A0; border: 2px dashed #5B6E5E; border-radius: 10px; padding: 12px 14px; font-size: 16px">Čakam na naslednjega …</li>
+</ul>
+<button type="button" style="height: 60px; margin-top: 8px; background: #F2C14E; color: #1E2B23; border: 3px solid #121A15; border-radius: 10px; box-shadow: 0 4px 0 #121A15; font-family: 'Bitter', serif; font-size: 19px; font-weight: 700; cursor: pointer">Začni igro</button>
+<p style="margin: 0; font-size: 14px; color: #A9B3A0; text-align: center">Za začetek rabiš vsaj 3 igralce.</p>
+</section>
+</main>
+<div aria-hidden="true" style="height: 22px; background: #6B4A2E; border-top: 3px solid #121A15"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
