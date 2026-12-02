@@ -1,11 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-question-card',
-  imports: [],
   templateUrl: './question-card.html',
-  styleUrl: './question-card.scss',
+  styleUrl: './question-card.scss'
 })
 export class QuestionCard {
-
+  besedilo = input('Kdo bi najverjetneje …?');
+  stevilka = input('1');
 }

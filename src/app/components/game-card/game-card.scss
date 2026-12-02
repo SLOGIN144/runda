@@ -1,0 +1,13 @@
+.kartica {
+  margin-bottom: 16px;
+  background: var(--zelena-svetla);
+  border: 3px solid var(--crna);
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 var(--crna);
+  padding: 20px;
+
+  h3 { margin: 0 0 4px; }
+  .predloga { margin: 0 0 12px; opacity: 0.8; }
+  .oznake { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .gumbi { display: flex; gap: 8px; }
+}

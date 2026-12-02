@@ -1,0 +1,13 @@
+.vprasanje {
+  margin-bottom: 16px;
+  background: var(--krem);
+  color: var(--crna);
+  border: 4px solid var(--crna);
+  border-radius: 16px;
+  box-shadow: 8px 8px 0 var(--crna);
+  padding: 32px;
+  text-align: center;
+
+  .stevilka { font-weight: bold; color: var(--opeka); text-transform: uppercase; font-size: 14px; }
+  p { font-family: 'Rye', serif; font-size: 28px; margin: 12px 0 0; }
+}

@@ -1,0 +1,15 @@
+.vstop {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+
+  app-text-input {
+    flex: 1;
+  }
+
+  // TextInput ima spodaj margin-bottom: 16px, zato gumb dvignemo enako,
+  // da se poravna s poljem za vnos.
+  app-button {
+    margin-bottom: 16px;
+  }
+}

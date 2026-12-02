@@ -1,1 +1,12 @@
-<p>game-card works!</p>
+<article class="kartica">
+  <h3>{{ ime() }}</h3>
+  <p class="predloga">{{ predloga() }}</p>
+  <div class="oznake">
+    <app-badge [vrsta]="divjost()">{{ divjost() }}</app-badge>
+    <span>{{ steviloVprasanj() }} vprašanj</span>
+  </div>
+  <div class="gumbi">
+    <app-button>Igraj</app-button>
+    <app-button vrsta="obroba">Uredi</app-button>
+  </div>
+</article>

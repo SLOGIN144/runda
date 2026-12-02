@@ -1,0 +1,21 @@
+.lestvica {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    text-align: left;
+    color: var(--rumena);
+    border-bottom: 2px solid var(--medenina);
+    padding: 8px;
+  }
+
+  td {
+    padding: 8px;
+    border-bottom: 1px solid var(--zelena);
+  }
+
+  td:last-child {
+    font-weight: bold;
+    color: var(--rumena);
+  }
+}
