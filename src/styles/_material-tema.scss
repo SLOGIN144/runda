@@ -1,0 +1,61 @@
+// Tema Angular Material, prilagojena dizajnu »Za šankom«.
+// Material 20 uporablja sistem Material 3: mat.theme() ustvari CSS spremenljivke --mat-sys-*,
+// ki jih uporabljajo vse Material komponente. Z mat.theme-overrides() te spremenljivke
+// zamenjamo z našimi barvami, da komponente ne dobijo privzetega vijoličnega videza.
+@use '@angular/material' as mat;
+@use 'spremenljivke' as *;
+
+@mixin tema {
+  // 1) osnova: temna tema, pisavi Bitter (besedilo) in Rye (okrasni naslovi)
+  @include mat.theme((
+    color: (
+      theme-type: dark,
+      primary: mat.$orange-palette,
+      tertiary: mat.$green-palette,
+    ),
+    typography: (
+      plain-family: $pisava-besedilo,
+      brand-family: $pisava-naslov,
+      regular-weight: 400,
+      medium-weight: 600,
+      bold-weight: 700,
+    ),
+    density: 0,
+  ));
+
+  // 2) naše barve namesto generiranih
+  @include mat.theme-overrides((
+    primary: $rumena,
+    on-primary: $zelena,
+    primary-container: $medenina,
+    on-primary-container: $zelena,
+    secondary: $medenina,
+    on-secondary: $zelena,
+    secondary-container: $rob,
+    on-secondary-container: $krem,
+    tertiary: $opeka,
+    on-tertiary: $krem-svetla,
+    error: $napaka,
+    on-error: $zelena,
+    background: $zelena,
+    on-background: $krem,
+    surface: $zelena-svetla,
+    on-surface: $krem,
+    on-surface-variant: $besedilo-mehko,
+    surface-container-lowest: $zelena-temna,
+    surface-container-low: $zelena-temna,
+    surface-container: $zelena-svetla,
+    surface-container-high: $zelena-svetla,
+    surface-container-highest: $rob,
+    inverse-surface: $krem,
+    inverse-on-surface: $zelena,
+    inverse-primary: $opeka-temna,
+    outline: $medenina,
+    outline-variant: $rob,
+    // zaobljenost kot pri naših gumbih in karticah
+    corner-extra-small: $zaobljenost-mala,
+    corner-small: $zaobljenost-mala,
+    corner-medium: $zaobljenost,
+    corner-large: $zaobljenost-velika,
+  ));
+}

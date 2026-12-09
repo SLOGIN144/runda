@@ -75,8 +75,66 @@ Dizajn »Za šankom«: temno zelena, medeninasta in krem barva, pisavi Rye (nasl
 | ![Domov](docs/posnetki/domov.png) | ![Moje igre](docs/posnetki/moje-igre.png) |
 | **Čakalnica** | **Igra** |
 | ![Čakalnica](docs/posnetki/cakalnica.png) | ![Igra](docs/posnetki/igra.png) |
+| **Urejevalnik igre** | **Raziskuj** |
+| ![Urejevalnik](docs/posnetki/urejevalnik.png) | ![Raziskuj](docs/posnetki/raziskuj.png) |
 | **Admin** | |
 | ![Admin](docs/posnetki/admin.png) | |
+
+## Tehnologije in knjižnice
+
+| Tehnologija | Različica | Za kaj |
+|---|---|---|
+| Angular (standalone komponente, `input()` signali) | 20 | čelni del |
+| TypeScript | 5.9 | jezik |
+| SCSS | | videz, skupne spremenljivke in mixini |
+| Angular Material in CDK | 20 | gumbi, preklopni gumbi, stikala, meni, namigi, obvestila |
+| Font Awesome (`@fortawesome/angular-fontawesome` 3, ikone `free-solid-svg-icons` 7) | 7 | ikone |
+| Google Fonts: Rye, Bitter | | pisavi dizajna |
+
+Načrtovano za zaledni del (še ni narejen): Node.js, podatkovna baza in WebSocket za igranje v živo.
+
+### Angular Material
+
+Material komponente imajo privzeto vijoličen videz, zato je v `src/styles/_material-tema.scss` tema, ki Materialove barve (`--mat-sys-*`) zamenja z barvami »Za šankom«, v `src/styles/_material-komponente.scss` pa so dodani še debeli robovi, trde sence in tablete.
+
+| Komponenta | Kje |
+|---|---|
+| `matButton` | vsi gumbi (`ui/button`) |
+| `mat-button-toggle-group` | filtri v Moje igre in Raziskuj |
+| `mat-slide-toggle` | urejevalnik: javna igra, izenačenje |
+| `mat-menu` | gumb ⋮ na kartici v Moje igre (podvoji, deli, izbriši) |
+| `matTooltip` | gumba samo z ikono (izbriši vprašanje, več možnosti) |
+| `MatSnackBar` | urejevalnik: obvestilo »Osnutek je shranjen« |
+
+### Font Awesome
+
+Ikone so uvožene v TypeScript datoteki komponente in prikazane z `<fa-icon>`, brez `<i class="fa">` in brez CDN:
+
+```ts
+import { FaIconComponent } from '@fortawesome/angular-fontawesome';
+import { faPlay } from '@fortawesome/free-solid-svg-icons';
+
+@Component({ imports: [FaIconComponent], ... })
+export class Lobby {
+  protected readonly ikone = { zacni: faPlay };
+}
+```
+
+```html
+<fa-icon [icon]="ikone.zacni"></fa-icon> Začni igro
+```
+
+| Ikona | Funkcija | Kje |
+|---|---|---|
+| `faPlay` | igraj, začni igro | Moje igre, Raziskuj, Čakalnica |
+| `faPlus` | nova igra | Moje igre |
+| `faPenToSquare` | uredi igro | Moje igre |
+| `faEllipsisVertical` | več možnosti | kartica v Moje igre |
+| `faCopy`, `faShareNodes`, `faTrashCan` | podvoji, deli, izbriši igro | meni na kartici |
+| `faTrashCan` | izbriši vprašanje | urejevalnik (`question-list-item`) |
+| `faMagnifyingGlass` | iskanje iger | Raziskuj |
+| `faUsers` | igralci za mizo | Čakalnica |
+| `faCheck` | igralec je že glasoval | Igra (`player-list`) |
 
 ## Struktura map
 
@@ -86,7 +144,9 @@ runda/
 │   ├── styles.scss            globalni videz in skupni razredi (.stran, .mreza, .tabela, .filtri …)
 │   ├── styles/
 │   │   ├── _spremenljivke.scss  barve, pisave, velikosti, razmiki, robovi, sence
-│   │   └── _mixini.scss         kremno-polje, oznaka-velike-crke
+│   │   ├── _mixini.scss         kremno-polje, oznaka-velike-crke
+│   │   ├── _material-tema.scss       tema Angular Material v barvah »Za šankom«
+│   │   └── _material-komponente.scss videz Material komponent (robovi, sence, tablete)
 │   └── app/
 │       ├── app.routes.ts      vse poti
 │       ├── layout/    (3)     header, nav, footer
@@ -111,6 +171,8 @@ Podrobno o komponentah: [komponente.md](komponente.md).
 | Registracija, podrobnosti igre, zgodovina, profil, pridruži se, prijava vprašanja, 404 | dodani v 3. in 4. tednu |
 | Komponente | 25 → 45 (layout 3, ui 10, components 12, pages 20) |
 | Mapa `services/` (auth, game, room) | še ni; pride, ko bodo podatki prišli z zaledja |
+| Angular Material (vsaj 4 vrste komponent) | 6 vrst, prilagojenih dizajnu (5. teden) |
+| Font Awesome (vsaj 5 ikon) | 10 ikon prek `<fa-icon>` (5. teden) |
 | Delovanje obrazcev, prijava, prava soba s kodo | še ni (statični osnutki) |
 
 **Kaj se je spremenilo:**
@@ -119,6 +181,16 @@ Podrobno o komponentah: [komponente.md](komponente.md).
 - **Igralec lahko prijavi neprimerno vprašanje** (`/soba/:koda/prijavi`), kar gre adminu v moderacijo.
 - Igre imajo stran s **podrobnostmi**, preden jo igraš, gostitelj pa ima **profil** in **zgodovino** odigranih rund.
 - Videz je urejen s **SCSS spremenljivkami in mixini**, ponavljajoči se deli so v skupnih komponentah.
+
+## Dnevnik napredka
+
+| Teden | Načrtovano | Narejeno | Težave | Sledi |
+|---|---|---|---|---|
+| 1 | ideja, vloge, podatkovni model, osnutki zaslonov, seznam komponent, Angular projekt | načrt v README, dizajn »Za šankom«, tabla GitHub Projects, prazen Angular 20 projekt | iskanje ideje, ki ni ena izmed milijona enakih | komponente |
+| 2 | komponente z Angular CLI, glava, navigacija, noga, statične strani | layout, glavni zasloni, prve skupne komponente | brez `@if` in `@for` je veliko ponavljanja v HTML | razširitev zaslonov |
+| 3 | obrazci, seznami, kartice, enoten videz, odzivnost | vsi glavni zasloni, obrazci, SCSS spremenljivke, meni za telefon | dolg meni na ozkem zaslonu | čiščenje komponent |
+| 4 | manj podvajanja, nove skupne komponente, vsi prikazi | mixini, `form-field`, `avatar`, `confirm-dialog`, profil, 404, dokumentacija | dve barvni kombinaciji imata prenizek kontrast | knjižnice UI |
+| 5 | Angular Material (vsaj 4 vrste), Font Awesome (vsaj 5 ikon) | 6 vrst Material komponent s temo »Za šankom«, 10 ikon Font Awesome | Material ima privzeto vijoličen videz in svoje velikosti, zato je bilo treba narediti lastno temo in pravila; paket `angular-fontawesome` 4 je že za Angular 21, zato je uporabljena različica 3; večji paket aplikacije (meja v `angular.json` dvignjena na 1 MB) | preverjanje, popravki, predstavitev, oddaja |
 
 ## Naloge
 

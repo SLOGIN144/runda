@@ -1,11 +1,13 @@
 @use 'spremenljivke' as *;
 
-.gumb {
+// .mat-mdc-button v selektorju: naša pravila so močnejša od privzetih Material pravil
+.gumb.mat-mdc-button {
   height: 52px;
   padding: 0 22px;
   font-family: $pisava-besedilo;
   font-size: 17px;
   font-weight: 700;
+  letter-spacing: normal;
   border: $rob-debel;
   border-radius: $zaobljenost;
   box-shadow: $senca-gumb;

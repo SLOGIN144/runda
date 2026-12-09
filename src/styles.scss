@@ -1,4 +1,6 @@
 @use 'spremenljivke' as *;
+@use 'material-tema';
+@use 'material-komponente';
 
 @import url('https://fonts.googleapis.com/css2?family=Rye&family=Bitter:wght@400;600;700&display=swap');
 
@@ -23,6 +25,11 @@
   --sivo-temno: #{$sivo-temno};
   --rjava: #{$rjava};
   --les: #{$les};
+}
+
+// Tema Angular Material (src/styles/_material-tema.scss)
+html {
+  @include material-tema.tema;
 }
 
 * { box-sizing: border-box; }
@@ -254,3 +261,6 @@ button:focus-visible {
   outline: 3px solid var(--rumena);
   outline-offset: 2px;
 }
+
+// Videz Material komponent (src/styles/_material-komponente.scss), na koncu, da preglasi pravila zgoraj
+@include material-komponente.komponente;

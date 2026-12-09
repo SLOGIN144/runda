@@ -1,0 +1,123 @@
+// Videz komponent Angular Material, prilagojen dizajnu »Za šankom«.
+// Barve pridejo iz teme (_material-tema.scss); tu dodamo še značilnosti dizajna:
+// debel črn rob, »trdo« senco spodaj, tablete in kremne podlage.
+// Pravila so globalna, ker Material komponente narišejo svoje elemente izven naših komponent
+// (meni, namig in obvestilo se prikažejo v posebnem sloju na koncu strani).
+@use 'spremenljivke' as *;
+
+@mixin komponente {
+
+  // ---------- Preklopni gumbi (mat-button-toggle-group class="filtri"): Moje igre, Raziskuj ----------
+  // Material skupino nariše kot en okvir s pregradami; tu jo razbijemo nazaj v ločene tablete.
+  // Notranji <button> že dobi obliko tablete iz pravila .filtri button v styles.scss.
+  .filtri.mat-button-toggle-group {
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+
+    .mat-button-toggle,
+    .mat-button-toggle + .mat-button-toggle {
+      border: 0;
+      background: transparent;
+      color: var(--krem);
+    }
+
+    .mat-button-toggle-label-content {
+      padding: 0;
+      line-height: normal;
+      font-family: $pisava-besedilo;
+      letter-spacing: normal;
+    }
+
+    // Materialov sloj za lebdenje in valovanje naj bo okrogel kot tableta
+    .mat-button-toggle-focus-overlay,
+    .mat-button-toggle-ripple {
+      border-radius: $zaobljenost-tableta;
+    }
+
+    .mat-button-toggle-checked .mat-button-toggle-button {
+      font-weight: 700;
+      background: var(--rumena);
+      color: var(--zelena);
+      border-color: var(--crna);
+    }
+  }
+
+
+  // ---------- Stikalo (mat-slide-toggle): urejevalnik igre ----------
+  // Besedilo levo, stikalo desno, čez vso širino (kot vrstice s pravili)
+  .mat-mdc-slide-toggle.stikalo {
+    display: block;
+
+    .mdc-form-field {
+      width: 100%;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    label {
+      margin: 0; // Material besedilo pri labelPosition="before" potisne desno k stikalu
+      padding: 0;
+      font-family: $pisava-besedilo;
+      font-size: $velikost-besedilo;
+      letter-spacing: normal;
+      color: var(--krem);
+      cursor: pointer;
+    }
+  }
+
+  // ---------- Meni (mat-menu): kartica igre ----------
+  .mat-mdc-menu-panel.meni-sank {
+    min-width: 200px;
+    background: var(--krem);
+    border: $rob-debel;
+    border-radius: $zaobljenost;
+    box-shadow: $senca-gumb;
+
+    .mat-mdc-menu-item {
+      gap: 12px;
+      color: var(--zelena);
+      font-family: $pisava-besedilo;
+      font-weight: 600;
+      letter-spacing: normal;
+
+      .mat-mdc-menu-item-text {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      &.nevarno { color: var(--opeka-temna); }
+    }
+  }
+
+  // ---------- Namig (matTooltip) ----------
+  .mat-mdc-tooltip .mdc-tooltip__surface {
+    font-family: $pisava-besedilo;
+    font-size: $velikost-oznaka;
+    font-weight: 600;
+    letter-spacing: normal;
+    border: 2px solid var(--crna);
+  }
+
+  // ---------- Obvestilo (MatSnackBar): kremni listek z debelim robom ----------
+  .mat-mdc-snack-bar-container.obvestilo-sank .mdc-snackbar__surface {
+    border: $rob-debel;
+    border-radius: $zaobljenost;
+    box-shadow: $senca-gumb;
+  }
+
+  .mat-mdc-snack-bar-container.obvestilo-sank {
+    .mat-mdc-snack-bar-label {
+      font-family: $pisava-besedilo;
+      font-weight: 600;
+      letter-spacing: normal;
+    }
+
+    .mat-mdc-snack-bar-action {
+      font-family: $pisava-besedilo;
+      font-weight: 700;
+      letter-spacing: normal;
+    }
+  }
+}

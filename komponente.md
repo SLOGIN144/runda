@@ -25,7 +25,7 @@ Skupaj je **45 komponent**: 3 v `layout/`, 10 v `ui/`, 12 v `components/` in 20 
 
 | Komponenta | Opis | Vhodi |
 |---|---|---|
-| `button` | gumb v štirih barvah, s stanji hover, focus in disabled | `vrsta`, `velikost`, `siroko`, `onemogocen` |
+| `button` | gumb v štirih barvah, s stanji hover, focus in disabled; znotraj je Material `matButton` | `vrsta`, `velikost`, `siroko`, `onemogocen` |
 | `badge` | majhna okrogla značka | `vrsta` |
 | `panel` | temen okvir z naslovom | `naslov` |
 | `stat-card` | velika številka z oznako | `stevilka`, `oznaka` |
@@ -40,9 +40,9 @@ Skupaj je **45 komponent**: 3 v `layout/`, 10 v `ui/`, 12 v `components/` in 20 
 
 | Komponenta | Opis | Vhodi |
 |---|---|---|
-| `game-card` | kremna kartica igre, gumbi so vstavljeni noter | `predloga`, `ime`, `opis` |
+| `game-card` | kremna kartica igre, gumbi so vstavljeni noter; zgoraj desno še značka in gumb z atributom `meni` | `predloga`, `ime`, `opis` |
 | `question-card` | velika kartica z vprašanjem | `predloga`, `besedilo`, `majhna` |
-| `question-list-item` | vrstica vprašanja v urejevalniku, pred brisanjem odpre `confirm-dialog` | `stevilka`, `besedilo`, `divjost` |
+| `question-list-item` | vrstica vprašanja v urejevalniku, pred brisanjem odpre `confirm-dialog`; koš je ikona Font Awesome z Material namigom | `stevilka`, `besedilo`, `divjost` |
 | `player-list` | igralci kot ploščice (čakalnica) ali oznake »je glasoval« (igra) | `vrsta` |
 | `drink-scoreboard` | lestvica požirkov | – |
 | `wildness-picker` | izbira divjosti Mild / Spicy / Extreme | – |
@@ -118,3 +118,26 @@ NotFound ........ Button
 | opečnata številka na kremni vrstici (urejevalnik) | 3,2 | **prenizko** |
 
 Zadnjih dveh nisem spreminjal, ker bi to spremenilo barve dizajna. Predlog: za gumb uporabiti temnejšo opeko `#A05A44` (razmerje 4,8), za številko pa `--opeka-temna`.
+
+## Angular Material (Teden 5, issue #28)
+
+Dokumentacija: [material.angular.dev/components](https://material.angular.dev/components/categories). Material 20 uporablja sistem Material 3: vsaka komponenta bere barve, pisave in zaobljenost iz CSS spremenljivk `--mat-sys-*`. Te nastavi tema v `src/styles/_material-tema.scss` (temno zelena, medenina, krem, pisavi Bitter in Rye), zato komponente nimajo privzetega vijoličnega videza.
+
+Izbral sem komponente, ki nadomestijo ali dopolnijo nekaj, kar je v aplikaciji že bilo, da se dizajn »Za šankom« ne spremeni:
+
+| Material komponenta | Modul | Kje | Zakaj |
+|---|---|---|---|
+| Gumb (`matButton`) | `MatButtonModule` | `ui/button` (vsi gumbi v aplikaciji) | dobi Material valovanje ob kliku in dostopnost, videz ostane naš |
+| Preklopni gumbi (`mat-button-toggle-group`) | `MatButtonToggleModule` | filtri v Moje igre in Raziskuj | filter je izbira ene možnosti iz skupine, kar je točno ta komponenta |
+| Stikalo (`mat-slide-toggle`) | `MatSlideToggleModule` | urejevalnik igre: javna igra, izenačenje | da/ne nastavitev je bolj jasna kot navadno potrditveno polje |
+| Meni (`mat-menu`) | `MatMenuModule` | kartica igre v Moje igre (⋮ Podvoji, Deli, Izbriši) | dodatna dejanja, ki ne rabijo svojega gumba |
+| Namig (`matTooltip`) | `MatTooltipModule` | gumbi samo z ikono (izbriši vprašanje, več možnosti) | pove, kaj gumb brez besedila naredi |
+| Obvestilo (`MatSnackBar`) | `MatSnackBarModule` | urejevalnik: »Shrani osnutek« | kratka potrditev, da se je nekaj zgodilo |
+
+Pregledal sem še kartice (`mat-card`), zavihke (`mat-tab-group`), orodno vrstico (`mat-toolbar`) in vnosna polja (`mat-form-field`). Teh nisem uporabil, ker imamo že svoje komponente `app-panel`, `app-game-card` in `app-form-field`, ki natančno sledijo dizajnu, Material različice pa bi ga spremenile.
+
+## Font Awesome (Teden 5, issue #31)
+
+Paketi: `@fortawesome/angular-fontawesome` (različica 3, ker je 4 že za Angular 21), `@fortawesome/fontawesome-svg-core` in `@fortawesome/free-solid-svg-icons`. Vsaka komponenta, ki rabi ikono, uvozi `FaIconComponent` in samo tiste ikone, ki jih rabi (ostale se ne pribijejo v paket aplikacije). Seznam desetih ikon in kje so, je v [README.md](README.md#font-awesome).
+
+Ikone so nadomestile ročno narisane SVG ikone v `question-list-item` (koš) in `player-list` (kljukica).

@@ -3,39 +3,43 @@
 
   <div class="iskanje">
     <label for="isci" class="skrito">Išči igre</label>
-    <input id="isci" type="search" placeholder="Išči po imenu igre …">
-    <div class="filtri">
-      <button type="button" class="izbran">Vse</button>
-      <button type="button">Kdo bi najverjetneje</button>
-      <button type="button">Resnica ali izziv</button>
-      <button type="button">Še nikoli nisem</button>
+    <div class="isci">
+      <fa-icon [icon]="ikonaIsci"></fa-icon>
+      <input id="isci" type="search" placeholder="Išči po imenu igre …">
     </div>
-    <div class="filtri">
-      <button type="button" class="izbran">Vsa divjost</button>
-      <button type="button">Mild</button>
-      <button type="button">Spicy</button>
-      <button type="button">Extreme</button>
-    </div>
+    <!-- Material preklopni gumbi: v vsaki skupini je izbran en filter -->
+    <mat-button-toggle-group class="filtri" value="vse" hideSingleSelectionIndicator aria-label="Predloga igre">
+      <mat-button-toggle value="vse">Vse</mat-button-toggle>
+      <mat-button-toggle value="kdo">Kdo bi najverjetneje</mat-button-toggle>
+      <mat-button-toggle value="resnica">Resnica ali izziv</mat-button-toggle>
+      <mat-button-toggle value="nikoli">Še nikoli nisem</mat-button-toggle>
+    </mat-button-toggle-group>
+    <mat-button-toggle-group class="filtri" value="vse" hideSingleSelectionIndicator aria-label="Divjost">
+      <mat-button-toggle value="vse">Vsa divjost</mat-button-toggle>
+      <mat-button-toggle value="mild">Mild</mat-button-toggle>
+      <mat-button-toggle value="spicy">Spicy</mat-button-toggle>
+      <mat-button-toggle value="extreme">Extreme</mat-button-toggle>
+    </mat-button-toggle-group>
   </div>
 
   <div class="mreza">
     <app-game-card predloga="Še nikoli nisem · Spicy" ime="Brucovanje 2026" opis="avtor tina_k · 40 vprašanj">
-      <a class="povezava" routerLink="/igra/4"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj to igro</app-button></a>
+      <a class="povezava" routerLink="/igra/4"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikonaIgraj"></fa-icon> Igraj to igro</app-button></a>
     </app-game-card>
     <app-game-card predloga="Kdo bi najverjetneje · Mild" ime="Družinsko kosilo" opis="avtor jan.p · 18 vprašanj">
-      <a class="povezava" routerLink="/igra/5"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj to igro</app-button></a>
+      <a class="povezava" routerLink="/igra/5"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikonaIgraj"></fa-icon> Igraj to igro</app-button></a>
     </app-game-card>
     <app-game-card predloga="Resnica ali izziv · Extreme" ime="Brez milosti" opis="avtor luka99 · 55 vprašanj">
-      <a class="povezava" routerLink="/igra/6"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj to igro</app-button></a>
+      <a class="povezava" routerLink="/igra/6"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikonaIgraj"></fa-icon> Igraj to igro</app-button></a>
     </app-game-card>
     <app-game-card predloga="Kdo bi najverjetneje · Spicy" ime="Maturantski izlet" opis="avtor filip_v · 24 vprašanj">
-      <a class="povezava" routerLink="/igra/1"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj to igro</app-button></a>
+      <a class="povezava" routerLink="/igra/1"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikonaIgraj"></fa-icon> Igraj to igro</app-button></a>
     </app-game-card>
     <app-game-card predloga="Resnica ali izziv · Mild" ime="Dekliščina" opis="avtor nika.z · 30 vprašanj">
-      <a class="povezava" routerLink="/igra/7"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj to igro</app-button></a>
+      <a class="povezava" routerLink="/igra/7"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikonaIgraj"></fa-icon> Igraj to igro</app-button></a>
     </app-game-card>
     <app-game-card predloga="Še nikoli nisem · Extreme" ime="Po polnoči" opis="avtor zan_m · 27 vprašanj">
-      <a class="povezava" routerLink="/igra/8"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj to igro</app-button></a>
+      <a class="povezava" routerLink="/igra/8"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikonaIgraj"></fa-icon> Igraj to igro</app-button></a>
     </app-game-card>
   </div>
 </div>

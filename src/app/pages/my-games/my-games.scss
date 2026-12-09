@@ -42,3 +42,15 @@ app-game-card a {
     font-weight: 700;
   }
 }
+
+// Gumb ⋮ (Material matIconButton) na kremni kartici: temna ikona namesto svetle iz teme
+.mat-mdc-icon-button.vec {
+  width: 36px;
+  height: 36px;
+  padding: 6px;
+  margin-right: -6px; // poravnano z desnim robom vsebine kartice
+  color: var(--zelena);
+  --mat-icon-button-state-layer-size: 36px;
+  --mat-icon-button-state-layer-color: var(--zelena);
+  --mat-icon-button-ripple-color: rgba(30, 43, 35, 0.2);
+}

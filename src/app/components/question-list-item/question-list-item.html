@@ -2,11 +2,9 @@
   <span class="stevilka">{{ stevilka() }}</span>
   <span class="besedilo">{{ besedilo() }}</span>
   <app-badge [vrsta]="divjost()">{{ divjost() }}</app-badge>
-  <button type="button" class="brisi" [attr.aria-label]="'Izbriši vprašanje ' + stevilka()" [attr.popovertarget]="'brisi-' + stevilka()">
-    <!-- ikona koša -->
-    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-      <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path>
-    </svg>
+  <!-- matTooltip = Material namig, ki se pokaže ob lebdenju ali fokusu -->
+  <button type="button" class="brisi" matTooltip="Izbriši vprašanje" [attr.aria-label]="'Izbriši vprašanje ' + stevilka()" [attr.popovertarget]="'brisi-' + stevilka()">
+    <fa-icon [icon]="ikonaKos"></fa-icon>
   </button>
 
   <!-- okno za potrditev brisanja -->

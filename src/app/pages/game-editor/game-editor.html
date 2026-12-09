@@ -2,7 +2,7 @@
 
   <app-page-heading naslov="Urejanje igre" nazaj="Moje igre" nazajPovezava="/moje-igre">
     <div class="vrsta-gumbov">
-      <app-button vrsta="obroba">Shrani osnutek</app-button>
+      <app-button vrsta="obroba" (click)="shraniOsnutek()">Shrani osnutek</app-button>
       <a class="povezava" routerLink="/soba/K7QX"><app-button>Igraj zdaj</app-button></a>
     </div>
   </app-page-heading>
@@ -24,15 +24,12 @@
           <label for="p1">Največ glasov pije</label>
           <input id="p1" type="number" value="2" class="stevilo">
         </div>
-        <div class="pravilo">
-          <label for="p2">Izenačenje: pijeta oba</label>
-          <input id="p2" type="checkbox" checked>
-        </div>
+        <!-- Material stikalo: da/ne nastavitev -->
+        <mat-slide-toggle class="stikalo" labelPosition="before" [checked]="true">Izenačenje: pijeta oba</mat-slide-toggle>
       </div>
 
-      <div class="pravilo locena">
-        <label for="javna">Javna igra <span class="namig">Vidijo jo vsi v Raziskuj</span></label>
-        <input id="javna" type="checkbox">
+      <div class="locena">
+        <mat-slide-toggle class="stikalo" labelPosition="before">Javna igra <span class="namig">Vidijo jo vsi v Raziskuj</span></mat-slide-toggle>
       </div>
      </div>
     </app-panel>

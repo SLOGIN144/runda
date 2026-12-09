@@ -1,8 +1,12 @@
 <article class="kartica">
   <div class="vrh">
     <span class="predloga">{{ predloga() }}</span>
-    <!-- sem pride značka (Javna / Zasebna), če jo podamo -->
-    <ng-content select="app-badge"></ng-content>
+    <div class="desno">
+      <!-- sem pride značka (Javna / Zasebna), če jo podamo -->
+      <ng-content select="app-badge"></ng-content>
+      <!-- sem pride gumb za meni z dodatnimi dejanji (element z atributom meni), če ga podamo -->
+      <ng-content select="[meni]"></ng-content>
+    </div>
   </div>
   <h2>{{ ime() }}</h2>
   <p class="opis">{{ opis() }}</p>

@@ -1,39 +1,44 @@
 <div class="stran">
   <app-page-heading naslov="Moje igre">
     <a class="povezava" routerLink="/igra/nova">
-      <app-button>+ Nova igra</app-button>
+      <app-button><fa-icon [icon]="ikone.nova"></fa-icon> Nova igra</app-button>
     </a>
   </app-page-heading>
 
-  <div class="filtri">
-    <button type="button" class="izbran">Vse · 4</button>
-    <button type="button">Javne · 2</button>
-    <button type="button">Zasebne · 2</button>
-  </div>
+  <!-- Material preklopni gumbi: naenkrat je izbran en filter -->
+  <mat-button-toggle-group class="filtri" value="vse" hideSingleSelectionIndicator aria-label="Prikaži igre">
+    <mat-button-toggle value="vse">Vse · 4</mat-button-toggle>
+    <mat-button-toggle value="javne">Javne · 2</mat-button-toggle>
+    <mat-button-toggle value="zasebne">Zasebne · 2</mat-button-toggle>
+  </mat-button-toggle-group>
 
   <div class="mreza">
     <app-game-card predloga="Kdo bi najverjetneje" ime="Maturantski izlet" opis="24 vprašanj · Spicy">
       <app-badge vrsta="javna">Javna</app-badge>
-      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
-      <a class="povezava" routerLink="/igra/1/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+      <button meni matIconButton class="vec" [matMenuTriggerFor]="meniIgre" matTooltip="Več možnosti" aria-label="Več možnosti"><fa-icon [icon]="ikone.vec"></fa-icon></button>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.igraj"></fa-icon> Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/1/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.uredi"></fa-icon> Uredi</app-button></a>
     </app-game-card>
 
     <app-game-card predloga="Resnica ali izziv" ime="Rojstni dan pri Maji" opis="31 vprašanj · Extreme">
       <app-badge vrsta="zasebna">Zasebna</app-badge>
-      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
-      <a class="povezava" routerLink="/igra/2/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+      <button meni matIconButton class="vec" [matMenuTriggerFor]="meniIgre" matTooltip="Več možnosti" aria-label="Več možnosti"><fa-icon [icon]="ikone.vec"></fa-icon></button>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.igraj"></fa-icon> Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/2/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.uredi"></fa-icon> Uredi</app-button></a>
     </app-game-card>
 
     <app-game-card predloga="Še nikoli nisem" ime="Petek po testu" opis="12 vprašanj · Mild">
       <app-badge vrsta="zasebna">Zasebna</app-badge>
-      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
-      <a class="povezava" routerLink="/igra/3/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+      <button meni matIconButton class="vec" [matMenuTriggerFor]="meniIgre" matTooltip="Več možnosti" aria-label="Več možnosti"><fa-icon [icon]="ikone.vec"></fa-icon></button>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.igraj"></fa-icon> Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/3/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.uredi"></fa-icon> Uredi</app-button></a>
     </app-game-card>
 
     <app-game-card predloga="Še nikoli nisem" ime="Božična zabava" opis="20 vprašanj · Mild">
       <app-badge vrsta="javna">Javna</app-badge>
-      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
-      <a class="povezava" routerLink="/igra/4/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+      <button meni matIconButton class="vec" [matMenuTriggerFor]="meniIgre" matTooltip="Več možnosti" aria-label="Več možnosti"><fa-icon [icon]="ikone.vec"></fa-icon></button>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.igraj"></fa-icon> Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/4/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true"><fa-icon [icon]="ikone.uredi"></fa-icon> Uredi</app-button></a>
     </app-game-card>
 
     <!-- prazna kartica za novo igro -->
@@ -42,6 +47,13 @@
       Ustvari novo igro
     </a>
   </div>
+
+  <!-- Material meni z dodatnimi dejanji; isti meni odpre gumb ⋮ na vsaki kartici -->
+  <mat-menu #meniIgre="matMenu" class="meni-sank" xPosition="before">
+    <button mat-menu-item><fa-icon [icon]="ikone.podvoji"></fa-icon> Podvoji igro</button>
+    <button mat-menu-item><fa-icon [icon]="ikone.deli"></fa-icon> Deli povezavo</button>
+    <button mat-menu-item class="nevarno"><fa-icon [icon]="ikone.izbrisi"></fa-icon> Izbriši igro</button>
+  </mat-menu>
 
   <!-- Osnutki: primer praznega stanja -->
   <section class="osnutki">

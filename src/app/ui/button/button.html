@@ -1,3 +1,4 @@
-<button type="button" [class]="'gumb ' + vrsta() + ' ' + velikost()" [class.siroko]="siroko()" [disabled]="onemogocen()">
+<!-- matButton = gumb iz Angular Material (valovanje ob kliku, dostopnost); videz je naš (button.scss) -->
+<button matButton type="button" [class]="'gumb ' + vrsta() + ' ' + velikost()" [class.siroko]="siroko()" [disabled]="onemogocen()">
   <ng-content></ng-content>
 </button>

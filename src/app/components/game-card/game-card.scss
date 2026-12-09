@@ -19,6 +19,12 @@
     gap: $razmik-s;
   }
 
+  .desno {
+    display: flex;
+    align-items: center;
+    gap: $razmik-xs;
+  }
+
   .predloga {
     font-size: 12px;
     font-weight: 700;

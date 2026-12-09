@@ -8,12 +8,12 @@
   <li class="caka">Čakam na naslednjega …</li>
 </ul>
 
-<!-- Igra: kdo je že glasoval -->
+<!-- Igra: kdo je že glasoval (kljukica je Font Awesome ikona) -->
 <ul class="glasovi" [hidden]="vrsta() !== 'glasovanje'">
-  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Ana</li>
-  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Žan</li>
-  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Maja</li>
-  <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Filip</li>
+  <li><fa-icon [icon]="ikonaGlasoval"></fa-icon>Ana</li>
+  <li><fa-icon [icon]="ikonaGlasoval"></fa-icon>Žan</li>
+  <li><fa-icon [icon]="ikonaGlasoval"></fa-icon>Maja</li>
+  <li><fa-icon [icon]="ikonaGlasoval"></fa-icon>Filip</li>
   <li class="caka">Luka čaka …</li>
   <li class="caka">Nika čaka …</li>
 </ul>
