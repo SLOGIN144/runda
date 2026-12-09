@@ -1,0 +1,41 @@
+@use 'spremenljivke' as *;
+@use 'mixini' as *;
+
+.polje {
+  display: flex;
+  flex-direction: column;
+  gap: $razmik-s;
+
+  // polje, ki ga podamo v <app-form-field>
+  ::ng-deep :is(input, select, textarea) {
+    height: 52px;
+    padding: 0 14px;
+    font-size: 17px;
+    @include kremno-polje;
+  }
+
+  ::ng-deep textarea {
+    height: auto;
+    padding: 12px 14px;
+  }
+
+  p {
+    margin: 0;
+    font-size: $velikost-malo;
+
+    &[hidden] { display: none; }
+  }
+
+  .namig { color: var(--sivo); }
+
+  .napaka {
+    font-weight: 700;
+    color: $napaka;
+  }
+
+  // ob napaki dobi polje rdečkast rob
+  &.z-napako ::ng-deep :is(input, select, textarea) {
+    border-color: $napaka;
+    box-shadow: 0 0 0 2px $napaka;
+  }
+}

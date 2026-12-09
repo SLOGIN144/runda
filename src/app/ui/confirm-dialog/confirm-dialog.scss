@@ -1,0 +1,58 @@
+@use 'spremenljivke' as *;
+
+// Popover se prikaže na sredini zaslona nad vsem ostalim
+.okno {
+  width: min(420px, calc(100% - 32px));
+  margin: auto;
+  padding: $razmik-l;
+  background: var(--zelena-svetla);
+  color: var(--krem);
+  border: $rob-debel;
+  border-radius: $zaobljenost-velika;
+  box-shadow: $senca-kartica;
+
+  // zatemnjeno ozadje za oknom
+  &::backdrop { background: rgba(18, 26, 21, 0.75); }
+
+  h2 {
+    margin: 0 0 $razmik-s;
+    font-family: $pisava-naslov;
+    font-weight: 400;
+    font-size: $velikost-h2;
+    color: var(--rumena);
+  }
+
+  p {
+    margin: 0 0 $razmik-l;
+    line-height: 1.5;
+    color: var(--besedilo-mehko);
+  }
+}
+
+.gumbi {
+  display: flex;
+  justify-content: flex-end;
+  gap: $razmik-s;
+
+  button {
+    height: 46px;
+    padding: 0 $razmik-m;
+    font-family: $pisava-besedilo;
+    font-size: $velikost-besedilo;
+    font-weight: 700;
+    border-radius: $zaobljenost;
+    cursor: pointer;
+  }
+
+  .preklici {
+    background: transparent;
+    color: var(--krem);
+    border: 2px solid var(--medenina);
+  }
+
+  .potrdi {
+    background: var(--opeka-temna);
+    color: var(--krem-svetla);
+    border: $rob-debel;
+  }
+}

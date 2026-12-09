@@ -1,0 +1,76 @@
+@use 'spremenljivke' as *;
+
+.stran {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.kdo {
+  display: flex;
+  align-items: center;
+  gap: $razmik-l;
+
+  h2 {
+    margin: 0;
+    font-family: $pisava-naslov;
+    font-weight: 400;
+    font-size: 32px;
+    color: var(--rumena);
+  }
+
+  .namig {
+    margin: $razmik-xs 0 0;
+    font-size: $velikost-malo;
+    color: var(--sivo);
+  }
+}
+
+.stolpca {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+
+  app-panel {
+    flex: 1 1 380px;
+    min-width: 0;
+  }
+}
+
+// Brisanje računa: črtkan opečnat okvir
+.nevarno {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $razmik-m;
+  padding: $razmik-l;
+  border: 3px dashed var(--opeka);
+  border-radius: $zaobljenost-velika;
+
+  h2 {
+    margin: 0;
+    font-size: $velikost-h3;
+  }
+
+  p {
+    margin: $razmik-xs 0 0;
+    font-size: $velikost-malo;
+    color: var(--besedilo-mehko);
+  }
+
+  .izbrisi {
+    height: 46px;
+    padding: 0 $razmik-m;
+    font-family: $pisava-besedilo;
+    font-size: $velikost-besedilo;
+    font-weight: 700;
+    background: var(--opeka-temna);
+    color: var(--krem-svetla);
+    border: $rob-debel;
+    border-radius: $zaobljenost;
+    cursor: pointer;
+
+    &:hover { filter: brightness(1.1); }
+  }
+}

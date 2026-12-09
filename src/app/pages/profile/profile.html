@@ -1,0 +1,66 @@
+<div class="stran">
+
+  <app-page-heading naslov="Moj profil" podnaslov="Tvoj račun gostitelja. Za igranje računa ne rabiš."></app-page-heading>
+
+  <!-- Kdo sem -->
+  <section class="kdo">
+    <app-avatar ime="filip_v" barva="rumena" velikost="velik"></app-avatar>
+    <div>
+      <h2>filip_v</h2>
+      <p class="namig">Gostitelj · član od 2. 11. 2026</p>
+    </div>
+  </section>
+
+  <div class="vrsta-stevilk">
+    <app-stat-card oznaka="Moje igre" stevilka="4"></app-stat-card>
+    <app-stat-card oznaka="Javne igre" stevilka="2"></app-stat-card>
+    <app-stat-card oznaka="Odigranih rund" stevilka="14"></app-stat-card>
+  </div>
+
+  <div class="stolpca">
+
+    <!-- Podatki računa -->
+    <app-panel naslov="Podatki računa">
+      <app-form-field oznaka="Uporabniško ime" za="ime" namig="To ime vidijo drugi pri tvojih javnih igrah.">
+        <input id="ime" type="text" value="filip_v">
+      </app-form-field>
+      <app-form-field oznaka="Email" za="email">
+        <input id="email" type="email" value="filip@primer.si">
+      </app-form-field>
+      <div class="vrsta-gumbov">
+        <app-button>Shrani spremembe</app-button>
+      </div>
+    </app-panel>
+
+    <!-- Geslo: primer polja z napako -->
+    <app-panel naslov="Spremeni geslo">
+      <app-form-field oznaka="Trenutno geslo" za="geslo">
+        <input id="geslo" type="password" value="geslo123">
+      </app-form-field>
+      <app-form-field oznaka="Novo geslo" za="novo-geslo" napaka="Geslo mora imeti vsaj 8 znakov.">
+        <input id="novo-geslo" type="password" value="abc">
+      </app-form-field>
+      <div class="vrsta-gumbov">
+        <app-button vrsta="obroba" [onemogocen]="true">Spremeni geslo</app-button>
+      </div>
+    </app-panel>
+
+  </div>
+
+  <!-- Nevarno območje -->
+  <section class="nevarno">
+    <div>
+      <h2>Izbriši račun</h2>
+      <p>Izbrišejo se tudi vse tvoje igre in vprašanja. Tega ni mogoče razveljaviti.</p>
+    </div>
+    <button type="button" class="izbrisi" popovertarget="izbrisi-racun">Izbriši račun</button>
+    <app-confirm-dialog
+      [id]="'izbrisi-racun'"
+      naslov="Izbrišem račun?"
+      besedilo="Izbrisane bodo vse tvoje igre in vprašanja. Tega ni mogoče razveljaviti."
+      potrdi="Da, izbriši">
+    </app-confirm-dialog>
+  </section>
+
+  <p class="spodaj"><a routerLink="/zgodovina">Zgodovina iger</a> · <a routerLink="/">Odjava</a></p>
+</div>

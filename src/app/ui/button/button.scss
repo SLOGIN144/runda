@@ -11,9 +11,25 @@
   box-shadow: $senca-gumb;
   cursor: pointer;
 
+  // stanja: lebdenje, pritisk, fokus s tipkovnico, onemogočen
+  &:hover { filter: brightness(1.08); }
+
   &:active {
     transform: translateY(2px);
     box-shadow: 0 2px 0 var(--crna);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--krem-svetla);
+    outline-offset: 3px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    filter: none;
+    transform: none;
+    box-shadow: none;
+    cursor: not-allowed;
   }
 
   // barve

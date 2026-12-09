@@ -1,0 +1,12 @@
+// Ilustracija se razširi do 620 px in ohrani razmerje
+:host {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}

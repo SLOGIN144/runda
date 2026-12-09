@@ -1,3 +1,5 @@
+@use 'mixini' as *;
+
 .stran {
   display: flex;
   flex-direction: column;
@@ -116,12 +118,8 @@
       min-width: 0;
       height: 54px;
       padding: 0 16px;
-      font-family: 'Bitter', serif;
       font-size: 17px;
-      background: var(--krem);
-      color: var(--zelena);
-      border: 3px solid var(--crna);
-      border-radius: 10px;
+      @include kremno-polje;
     }
 
     // izbira divjosti za novo vprašanje

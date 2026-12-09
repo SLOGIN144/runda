@@ -1,4 +1,5 @@
 @use 'spremenljivke' as *;
+@use 'mixini' as *;
 
 .polje {
   display: flex;
@@ -10,13 +11,7 @@
   input {
     height: 52px;
     padding: 0 14px;
-    font-family: $pisava-besedilo;
     font-size: 17px;
-    background: var(--krem);
-    color: var(--zelena);
-    border: $rob-debel;
-    border-radius: $zaobljenost;
-
-    &:focus { outline: 3px solid var(--rumena); }
+    @include kremno-polje;
   }
 }

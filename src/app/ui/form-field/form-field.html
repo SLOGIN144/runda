@@ -1,0 +1,7 @@
+<div class="polje" [class.z-napako]="napaka()">
+  <label class="oznaka-polja" [attr.for]="za()">{{ oznaka() }}</label>
+  <!-- sem pride input, select ali textarea -->
+  <ng-content></ng-content>
+  <p class="namig" [hidden]="!namig() || napaka()">{{ namig() }}</p>
+  <p class="napaka" role="alert" [hidden]="!napaka()">{{ napaka() }}</p>
+</div>

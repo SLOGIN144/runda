@@ -1,0 +1,34 @@
+@use 'spremenljivke' as *;
+
+// Krogec z začetnico igralca
+.avatar {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: $pisava-naslov;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--zelena);
+  border: $rob-debel;
+  border-radius: 50%;
+
+  &.medenina { background: var(--medenina); }
+  &.opeka    { background: var(--opeka); color: var(--krem-svetla); }
+  &.rumena   { background: var(--rumena); }
+  &.krem     { background: var(--krem); }
+
+  &.mal {
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  &.velik {
+    width: 96px;
+    height: 96px;
+    font-size: 44px;
+  }
+}

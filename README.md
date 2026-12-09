@@ -22,7 +22,7 @@ Mladi od 16 do 25 let na zabavah in druženjih.
 - Javne in zasebne igre ter iskanje javnih iger drugih uporabnikov
 - Štetje požirkov in lestvica na koncu igre
 - Zgodovina iger za prijavljene uporabnike
-- Admin plošča za urejanje vprašanj, iger, predlog in uporabnikov
+- Admin plošča za moderiranje: statistika, javne igre, prijavljena vprašanja in uporabniki
 
 Za pozneje: igralci sami predlagajo vprašanja, nove predloge (Skrita misija, Hitri odziv, Kaos kartice), igranje v živo prek WebSocketa.
 
@@ -32,7 +32,7 @@ Za pozneje: igralci sami predlagajo vprašanja, nove predloge (Skrita misija, Hi
 |---|---|---|
 | Gost (igralec) | ne | vpiše kodo sobe in vzdevek, glasuje, odgovarja |
 | Gostitelj | da (registracija, prijava, odjava) | ustvarja in ureja svoje igre, odpre sobo, vodi igro, vidi zgodovino |
-| Admin | da | ureja uradne predloge, igre, vprašanja in uporabnike |
+| Admin | da | moderira: skrije ali izbriše neprimerna vprašanja in igre, blokira uporabnike |
 
 ## Podatkovni model
 
@@ -49,24 +49,76 @@ Za pozneje: igralci sami predlagajo vprašanja, nove predloge (Skrita misija, Hi
 
 ## Zasloni
 
-Domov, prijava in registracija, moje igre, urejevalnik igre, raziskuj javne igre, čakalnica, igra (glavni zaslon), rezultat runde, glasovanje na telefonu in admin plošča.
+| Zaslon | Pot | Kdo |
+|---|---|---|
+| Domov | `/` | vsi |
+| Prijava, Registracija | `/prijava`, `/registracija` | gostitelj |
+| Moje igre | `/moje-igre` | gostitelj |
+| Nova igra, Urejevalnik | `/igra/nova`, `/igra/:id/uredi` | gostitelj |
+| Podrobnosti igre | `/igra/:id` | vsi |
+| Raziskuj | `/raziskuj` | vsi |
+| Zgodovina iger | `/zgodovina` | gostitelj |
+| Profil | `/profil` | gostitelj |
+| Čakalnica, Igra, Rezultat runde | `/soba/:koda`, `…/igra`, `…/rezultat` | gostitelj (računalnik) |
+| Pridruži se, Glasovanje, Prijavi vprašanje | `…/pridruzi`, `…/glas`, `…/prijavi` | igralec (telefon) |
+| Admin: vprašanja, igre, uporabniki | `/admin`, `/admin/igre`, `/admin/uporabniki` | admin |
+| Stran 404 | vse ostale poti | vsi |
 
-Dizajn: temno zelena, medeninasta in krem barva, pisavi Rye (naslovi) in Bitter (besedilo), ilustracije v slogu starega bara.
+Vsi zasloni so za zdaj statični (podatki so zapisani v HTML), obrazci še ne delujejo.
 
-## Komponente
+Dizajn »Za šankom«: temno zelena, medeninasta in krem barva, pisavi Rye (naslovi) in Bitter (besedilo), ilustracije v slogu starega bara.
 
-25 lastnih komponent, razdeljenih v mape:
+### Posnetki zaslonov
+
+| Domov | Moje igre |
+|---|---|
+| ![Domov](docs/posnetki/domov.png) | ![Moje igre](docs/posnetki/moje-igre.png) |
+| **Čakalnica** | **Igra** |
+| ![Čakalnica](docs/posnetki/cakalnica.png) | ![Igra](docs/posnetki/igra.png) |
+| **Admin** | |
+| ![Admin](docs/posnetki/admin.png) | |
+
+## Struktura map
 
 ```
-src/app/
-├── pages/        prikazi: home, login, my-games, game-editor, explore,
-│                 lobby, play, round-result, vote, admin
-├── layout/       header, nav, footer
-├── ui/           button, panel, badge, text-input, stat-card
-├── components/   game-card, question-card, question-list-item, player-list,
-│                 drink-scoreboard, wildness-picker, room-code-input
-└── services/     auth, game, room
+runda/
+├── src/
+│   ├── styles.scss            globalni videz in skupni razredi (.stran, .mreza, .tabela, .filtri …)
+│   ├── styles/
+│   │   ├── _spremenljivke.scss  barve, pisave, velikosti, razmiki, robovi, sence
+│   │   └── _mixini.scss         kremno-polje, oznaka-velike-crke
+│   └── app/
+│       ├── app.routes.ts      vse poti
+│       ├── layout/    (3)     header, nav, footer
+│       ├── ui/        (10)    button, badge, panel, stat-card, text-input, text-area,
+│       │                      page-heading, form-field, avatar, confirm-dialog
+│       ├── components/ (12)   game-card, question-card, question-list-item, player-list,
+│       │                      drink-scoreboard, wildness-picker, template-picker,
+│       │                      room-code-input, auth-box, empty-state, admin-menu, bar-shelves
+│       └── pages/     (20)    en zaslon = ena mapa (glej tabelo Zasloni)
+├── docs/posnetki/             posnetki zaslonov za README
+├── komponente.md              seznam komponent, vhodi in hierarhija
+└── odzivnost.md               pregled prikaza na telefonu, tablici in računalniku
 ```
+
+Podrobno o komponentah: [komponente.md](komponente.md).
+
+## Napredek glede na načrt iz 1. tedna
+
+| Načrt | Stanje |
+|---|---|
+| Zasloni iz 1. tedna (domov, prijava, moje igre, urejevalnik, raziskuj, čakalnica, igra, rezultat, glasovanje, admin) | narejeni po dizajnu »Za šankom« |
+| Registracija, podrobnosti igre, zgodovina, profil, pridruži se, prijava vprašanja, 404 | dodani v 3. in 4. tednu |
+| Komponente | 25 → 45 (layout 3, ui 10, components 12, pages 20) |
+| Mapa `services/` (auth, game, room) | še ni; pride, ko bodo podatki prišli z zaledja |
+| Delovanje obrazcev, prijava, prava soba s kodo | še ni (statični osnutki) |
+
+**Kaj se je spremenilo:**
+
+- **Vprašanja pišejo uporabniki sami.** Admin jih ne ureja več, ampak samo moderira: vidi statistiko, javne igre in prijavljena vprašanja ter neprimerna skrije ali izbriše.
+- **Igralec lahko prijavi neprimerno vprašanje** (`/soba/:koda/prijavi`), kar gre adminu v moderacijo.
+- Igre imajo stran s **podrobnostmi**, preden jo igraš, gostitelj pa ima **profil** in **zgodovino** odigranih rund.
+- Videz je urejen s **SCSS spremenljivkami in mixini**, ponavljajoči se deli so v skupnih komponentah.
 
 ## Naloge
 

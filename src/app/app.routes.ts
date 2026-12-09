@@ -17,6 +17,8 @@ import { AdminUsers } from './pages/admin-users/admin-users';
 import { AdminGames } from './pages/admin-games/admin-games';
 import { GameDetails } from './pages/game-details/game-details';
 import { History } from './pages/history/history';
+import { Profile } from './pages/profile/profile';
+import { NotFound } from './pages/not-found/not-found';
 
 export const routes: Routes = [
   { path: '', component: Home },
@@ -27,6 +29,7 @@ export const routes: Routes = [
   { path: 'igra/:id', component: GameDetails },
   { path: 'igra/:id/uredi', component: GameEditor },
   { path: 'zgodovina', component: History },
+  { path: 'profil', component: Profile },
   { path: 'raziskuj', component: Explore },
   { path: 'soba/:koda', component: Lobby },
   { path: 'soba/:koda/igra', component: Play },
@@ -37,5 +40,5 @@ export const routes: Routes = [
   { path: 'admin', component: Admin },
   { path: 'admin/uporabniki', component: AdminUsers },
   { path: 'admin/igre', component: AdminGames },
-  { path: '**', redirectTo: '' }
+  { path: '**', component: NotFound }
 ];

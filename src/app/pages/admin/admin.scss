@@ -1,16 +1,9 @@
+@use 'mixini' as *;
+
 .admin {
   flex: 1;
   display: flex;
   flex-wrap: wrap;
-}
-
-// skrita oznaka (samo za bralnike zaslona)
-.skrito {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
 }
 
 // Stranski meni je v komponenti <app-admin-menu>
@@ -23,12 +16,6 @@
   flex-direction: column;
   gap: 24px;
   padding: 32px;
-}
-
-.statistika {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 14px;
 }
 
 .naslov {
@@ -55,47 +42,17 @@
     max-width: 100%;
     height: 48px;
     padding: 0 14px;
-    font-family: 'Bitter', serif;
     font-size: 16px;
-    background: var(--krem);
-    color: var(--zelena);
-    border: 3px solid var(--crna);
-    border-radius: 10px;
+    @include kremno-polje;
   }
 }
 
-// Tabela (na ozkem zaslonu se pomika vodoravno znotraj okvirja)
+// Tabela: osnovni videz je skupni razred .tabela v styles.scss,
+// tukaj so samo posebnosti admin tabele
 .tabela {
   position: relative; // da skrita oznaka ostane znotraj okvirja
-  overflow-x: auto;
-  border: 3px solid var(--crna);
-  border-radius: 12px;
 
-  table {
-    width: 100%;
-    min-width: 760px;
-    border-collapse: collapse;
-    font-size: 15px;
-    background: var(--krem);
-    color: var(--zelena);
-  }
-
-  thead tr {
-    text-align: left;
-    background: var(--pesek);
-  }
-
-  th {
-    padding: 12px 14px;
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-  }
-
-  td {
-    padding: 12px 14px;
-    border-top: 2px solid #C9B892;
-  }
+  table { min-width: 760px; }
 
   .dejanja {
     padding: 8px 14px;

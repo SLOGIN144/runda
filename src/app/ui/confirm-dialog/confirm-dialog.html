@@ -1,0 +1,8 @@
+<div class="okno" [id]="id()" popover role="alertdialog" [attr.aria-labelledby]="id() + '-naslov'">
+  <h2 [id]="id() + '-naslov'">{{ naslov() }}</h2>
+  <p>{{ besedilo() }}</p>
+  <div class="gumbi">
+    <button type="button" class="preklici" [attr.popovertarget]="id()" popovertargetaction="hide">Prekliči</button>
+    <button type="button" class="potrdi" [attr.popovertarget]="id()" popovertargetaction="hide">{{ potrdi() }}</button>
+  </div>
+</div>

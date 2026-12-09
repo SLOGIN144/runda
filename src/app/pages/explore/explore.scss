@@ -1,3 +1,5 @@
+@use 'mixini' as *;
+
 .stran {
   display: flex;
   flex-direction: column;
@@ -8,15 +10,6 @@
     font-size: 36px;
     font-weight: 700;
   }
-}
-
-// skrita oznaka (samo za bralnike zaslona)
-.skrito {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
 }
 
 .iskanje {
@@ -30,39 +23,8 @@
     min-width: 0;
     height: 52px;
     padding: 0 16px;
-    font-family: 'Bitter', serif;
     font-size: 17px;
-    background: var(--krem);
-    color: var(--zelena);
-    border: 3px solid var(--crna);
-    border-radius: 10px;
-  }
-}
-
-// filtri po predlogi
-.filtri {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-
-  button {
-    height: 44px;
-    padding: 0 16px;
-    font-family: 'Bitter', serif;
-    font-size: 15px;
-    font-weight: 600;
-    background: transparent;
-    color: var(--krem);
-    border: 2px solid var(--rob);
-    border-radius: 999px;
-    cursor: pointer;
-
-    &.izbran {
-      font-weight: 700;
-      background: var(--rumena);
-      color: var(--zelena);
-      border-color: var(--crna);
-    }
+    @include kremno-polje;
   }
 }
 

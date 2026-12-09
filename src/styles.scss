@@ -240,3 +240,17 @@ main.vsebina > :not(router-outlet) {
   overflow: hidden;
   clip: rect(0 0 0 0);
 }
+
+// Vrsta kartic s številkami (<app-stat-card>): Admin, Zgodovina, Podrobnosti igre
+.vrsta-stevilk {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+// Vidni fokus pri premikanju s tipkovnico (Tab) za povezave in gumbe
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--rumena);
+  outline-offset: 2px;
+}

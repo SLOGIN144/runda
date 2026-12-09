@@ -32,6 +32,13 @@
     color: var(--zelena);
     border: 0;
     cursor: pointer;
+
+    &:hover { color: var(--opeka-temna); }
+
+    &:focus-visible {
+      outline: 3px solid var(--opeka-temna);
+      border-radius: 8px;
+    }
   }
 }
 

@@ -1,0 +1,30 @@
+// Skupni mixini. V komponenti:  @use 'mixini' as *;
+@use 'spremenljivke' as *;
+
+// Kremno vnosno polje (input, textarea, select) z vidnim fokusom
+@mixin kremno-polje {
+  font-family: $pisava-besedilo;
+  background: var(--krem);
+  color: var(--zelena);
+  border: $rob-debel;
+  border-radius: $zaobljenost;
+
+  &:focus-visible {
+    outline: 3px solid var(--rumena);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+// Majhna oznaka z velikimi črkami (KODA SOBE, PRAVILA …)
+@mixin oznaka-velike-crke($barva: var(--medenina)) {
+  font-size: $velikost-oznaka;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: $barva;
+}

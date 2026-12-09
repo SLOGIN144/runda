@@ -17,12 +17,7 @@
   background: var(--zelena-svetla);
   border-right: 3px solid var(--crna);
 
-  svg {
-    display: block;
-    width: 100%;
-    max-width: 620px;
-    height: auto;
-  }
+  // ilustracija je v komponenti <app-bar-shelves>
 
   // tabla "Runda" z dvojnim okvirjem, rahlo zasukana
   .tabla {
