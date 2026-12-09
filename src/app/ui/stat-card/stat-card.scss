@@ -1,13 +1,15 @@
+@use 'spremenljivke' as *;
+
 .statistika {
   display: flex;
   flex-direction: column;
-  padding: 16px;
+  padding: $razmik-m;
   background: var(--zelena-svetla);
-  border: 3px solid var(--crna);
-  border-radius: 12px;
+  border: $rob-debel;
+  border-radius: $zaobljenost-velika;
 
   .oznaka {
-    font-size: 13px;
+    font-size: $velikost-oznaka;
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;

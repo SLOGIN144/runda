@@ -1,0 +1,57 @@
+// Skupne SCSS spremenljivke po dizajnu »Za šankom«.
+// V komponenti jih uporabiš z:  @use 'spremenljivke' as *;
+// (pot do mape src/styles je nastavljena v angular.json → stylePreprocessorOptions)
+
+// ---------- Barve ----------
+$zelena: #1E2B23;          // ozadje strani
+$zelena-temna: #18231C;    // glava, stranski meni
+$zelena-svetla: #2A3A2F;   // paneli
+$rob: #3F5244;             // tanki robovi, črtkane črte
+$rob-svetel: #5B6E5E;      // črtkani robovi "čakam …"
+$crna: #121A15;            // debeli robovi in sence
+$medenina: #C8963E;        // oznake, okvirji
+$rumena: #F2C14E;          // glavni gumb, naslovi
+$opeka: #B86A55;           // drugi gumb
+$opeka-temna: #8A3B2A;     // napisi predlog na kremni podlagi
+$krem: #EFE3C8;            // besedilo, kartice, polja
+$krem-svetla: #FFF6E0;     // besedilo na opečnatem gumbu
+$pesek: #D9C79E;           // glava tabele
+$besedilo-mehko: #D9CDB2;  // manj pomembno besedilo
+$sivo: #A9B3A0;            // namigi
+$sivo-temno: #8E9A86;      // drobni tisk
+$rjava: #4A4234;           // besedilo na kartici
+$les: #6B4A2E;             // lesena polica / šank
+
+// ---------- Pisave ----------
+$pisava-naslov: 'Rye', serif;              // veliki okrasni naslovi
+$pisava-besedilo: 'Bitter', Georgia, serif; // vse ostalo
+
+// Lestvica velikosti
+$velikost-h1: 36px;
+$velikost-h2: 24px;
+$velikost-h3: 20px;
+$velikost-besedilo: 16px;
+$velikost-malo: 14px;
+$velikost-oznaka: 13px;   // KODA SOBE, IME IGRE …
+
+// ---------- Razmiki ----------
+$razmik-xs: 4px;
+$razmik-s: 8px;
+$razmik-m: 16px;
+$razmik-l: 24px;
+$razmik-xl: 32px;
+$razmik-xxl: 48px;
+
+$sirina-vsebine: 1280px;
+
+// ---------- Robovi, zaobljenost, sence ----------
+$rob-debel: 3px solid $crna;   // kartice, gumbi, paneli, polja
+$rob-tanek: 2px solid $rob;    // filtri, možnosti
+
+$zaobljenost-mala: 8px;        // povezave v meniju
+$zaobljenost: 10px;            // gumbi in polja
+$zaobljenost-velika: 14px;     // kartice in paneli
+$zaobljenost-tableta: 999px;   // značke in filtri
+
+$senca-gumb: 0 4px 0 $crna;    // "trd" spodnji rob gumba
+$senca-kartica: 0 6px 0 $crna;

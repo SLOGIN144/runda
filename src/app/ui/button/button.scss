@@ -1,12 +1,14 @@
+@use 'spremenljivke' as *;
+
 .gumb {
   height: 52px;
   padding: 0 22px;
-  font-family: 'Bitter', serif;
+  font-family: $pisava-besedilo;
   font-size: 17px;
   font-weight: 700;
-  border: 3px solid var(--crna);
-  border-radius: 10px;
-  box-shadow: 0 4px 0 var(--crna);
+  border: $rob-debel;
+  border-radius: $zaobljenost;
+  box-shadow: $senca-gumb;
   cursor: pointer;
 
   &:active {
@@ -42,7 +44,7 @@
   &.mal {
     height: 46px;
     padding: 0 16px;
-    font-size: 16px;
+    font-size: $velikost-besedilo;
     box-shadow: none;
   }
 

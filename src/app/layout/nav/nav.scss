@@ -28,10 +28,18 @@
 }
 
 @media (max-width: 700px) {
+  // Na telefonu: vse povezave v eni vrstici, ki se pomika vodoravno
   .navigacija {
+    flex-wrap: nowrap;
     gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none; // skrij drsnik (Firefox)
+
+    &::-webkit-scrollbar { display: none; } // skrij drsnik (Chrome, Safari)
 
     a {
+      flex-shrink: 0;
+      white-space: nowrap;
       font-size: 15px;
       padding: 8px;
     }

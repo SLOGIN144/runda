@@ -1,18 +1,20 @@
+@use 'spremenljivke' as *;
+
 .polje {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: $razmik-s;
 
   textarea {
     padding: 12px 14px;
-    font-family: 'Bitter', serif;
+    font-family: $pisava-besedilo;
     font-size: 17px;
     line-height: 1.4;
     resize: vertical;
     background: var(--krem);
     color: var(--zelena);
-    border: 3px solid var(--crna);
-    border-radius: 10px;
+    border: $rob-debel;
+    border-radius: $zaobljenost;
 
     &:focus { outline: 3px solid var(--rumena); }
   }

@@ -1,15 +1,17 @@
+@use 'spremenljivke' as *;
+
 // Naslov strani: povezava nazaj, h1, podnaslov in gumbi na desni
 .glava {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 16px;
+  gap: $razmik-m;
 
   .nazaj {
     display: block;
     margin-bottom: 6px;
-    font-size: 14px;
+    font-size: $velikost-malo;
     color: var(--besedilo-mehko);
 
     &[hidden] { display: none; }
@@ -17,7 +19,7 @@
 
   h1 {
     margin: 0;
-    font-size: 36px;
+    font-size: $velikost-h1;
     font-weight: 700;
   }
 

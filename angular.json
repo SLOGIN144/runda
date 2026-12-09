@@ -19,6 +19,9 @@
           "options": {
             "browser": "src/main.ts",
             "inlineStyleLanguage": "scss",
+            "stylePreprocessorOptions": {
+              "includePaths": ["src/styles"]
+            },
             "polyfills": [
               "zone.js"
             ],

@@ -1,19 +1,21 @@
+@use 'spremenljivke' as *;
+
 .polje {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: $razmik-s;
 
   // .oznaka-polja je skupni razred v styles.scss
 
   input {
     height: 52px;
     padding: 0 14px;
-    font-family: 'Bitter', serif;
+    font-family: $pisava-besedilo;
     font-size: 17px;
     background: var(--krem);
     color: var(--zelena);
-    border: 3px solid var(--crna);
-    border-radius: 10px;
+    border: $rob-debel;
+    border-radius: $zaobljenost;
 
     &:focus { outline: 3px solid var(--rumena); }
   }

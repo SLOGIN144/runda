@@ -1,3 +1,5 @@
+@use 'spremenljivke' as *;
+
 .prazno {
   display: flex;
   flex-direction: column;
@@ -6,13 +8,13 @@
   padding: 36px 24px;
   text-align: center;
   border: 3px dashed var(--rob-svetel);
-  border-radius: 14px;
+  border-radius: $zaobljenost-velika;
 
   svg { color: var(--medenina); }
 
   h3 {
     margin: 0;
-    font-size: 20px;
+    font-size: $velikost-h3;
     font-weight: 700;
   }
 

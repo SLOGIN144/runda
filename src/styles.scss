@@ -1,25 +1,28 @@
+@use 'spremenljivke' as *;
+
 @import url('https://fonts.googleapis.com/css2?family=Rye&family=Bitter:wght@400;600;700&display=swap');
 
 // Barve iz dizajna "Za šankom"
 :root {
-  --zelena: #1E2B23;          // ozadje strani
-  --zelena-temna: #18231C;    // glava, stranski meni
-  --zelena-svetla: #2A3A2F;   // paneli
-  --rob: #3F5244;             // tanki robovi, črtkane črte
-  --rob-svetel: #5B6E5E;      // črtkani robovi "čakam …"
-  --crna: #121A15;            // debeli robovi in sence
-  --medenina: #C8963E;        // oznake, okvirji
-  --rumena: #F2C14E;          // glavni gumb, naslovi
-  --opeka: #B86A55;           // drugi gumb
-  --opeka-temna: #8A3B2A;     // napisi predlog na kremni podlagi
-  --krem: #EFE3C8;            // besedilo, kartice, polja
-  --krem-svetla: #FFF6E0;     // besedilo na opečnatem gumbu
-  --pesek: #D9C79E;           // glava tabele
-  --besedilo-mehko: #D9CDB2;  // manj pomembno besedilo
-  --sivo: #A9B3A0;            // namigi
-  --sivo-temno: #8E9A86;      // drobni tisk
-  --rjava: #4A4234;           // besedilo na kartici
-  --les: #6B4A2E;             // lesena polica / šank
+  // CSS spremenljivke dobijo vrednosti iz SCSS spremenljivk (src/styles/_spremenljivke.scss)
+  --zelena: #{$zelena};
+  --zelena-temna: #{$zelena-temna};
+  --zelena-svetla: #{$zelena-svetla};
+  --rob: #{$rob};
+  --rob-svetel: #{$rob-svetel};
+  --crna: #{$crna};
+  --medenina: #{$medenina};
+  --rumena: #{$rumena};
+  --opeka: #{$opeka};
+  --opeka-temna: #{$opeka-temna};
+  --krem: #{$krem};
+  --krem-svetla: #{$krem-svetla};
+  --pesek: #{$pesek};
+  --besedilo-mehko: #{$besedilo-mehko};
+  --sivo: #{$sivo};
+  --sivo-temno: #{$sivo-temno};
+  --rjava: #{$rjava};
+  --les: #{$les};
 }
 
 * { box-sizing: border-box; }
@@ -28,7 +31,8 @@ body {
   margin: 0;
   background: var(--zelena);
   color: var(--krem);
-  font-family: 'Bitter', Georgia, serif;
+  font-family: $pisava-besedilo;
+  font-size: $velikost-besedilo;
 
   a { color: var(--krem); }
   a:hover { color: var(--krem-svetla); }
@@ -46,7 +50,7 @@ main.vsebina > :not(router-outlet) {
 // Vsebina strani na sredini
 .stran {
   width: 100%;
-  max-width: 1280px;
+  max-width: $sirina-vsebine;
   margin: 0 auto;
   padding: 36px 48px 48px;
 }
