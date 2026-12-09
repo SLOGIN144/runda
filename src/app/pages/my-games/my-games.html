@@ -6,6 +6,12 @@
     </a>
   </div>
 
+  <div class="filtri">
+    <button type="button" class="izbran">Vse · 4</button>
+    <button type="button">Javne · 2</button>
+    <button type="button">Zasebne · 2</button>
+  </div>
+
   <div class="mreza">
     <app-game-card predloga="Kdo bi najverjetneje" ime="Maturantski izlet" opis="24 vprašanj · Spicy">
       <app-badge vrsta="javna">Javna</app-badge>
@@ -25,10 +31,24 @@
       <a class="povezava" routerLink="/igra/3/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
     </app-game-card>
 
+    <app-game-card predloga="Še nikoli nisem" ime="Božična zabava" opis="20 vprašanj · Mild">
+      <app-badge vrsta="javna">Javna</app-badge>
+      <a class="povezava" routerLink="/soba/K7QX"><app-button vrsta="opeka" velikost="mal" [siroko]="true">Igraj</app-button></a>
+      <a class="povezava" routerLink="/igra/4/uredi"><app-button vrsta="temna" velikost="mal" [siroko]="true">Uredi</app-button></a>
+    </app-game-card>
+
     <!-- prazna kartica za novo igro -->
     <a class="nova povezava" routerLink="/igra/nova">
       <span class="plus">+</span>
       Ustvari novo igro
     </a>
   </div>
+
+  <!-- Osnutki: primer praznega stanja -->
+  <section class="osnutki">
+    <h2>Osnutki</h2>
+    <app-empty-state naslov="Nimaš še nobenega osnutka" besedilo="Ko začneš pisati igro in je še ne objaviš, jo najdeš tukaj.">
+      <a class="povezava" routerLink="/igra/nova"><app-button vrsta="obroba">Začni novo igro</app-button></a>
+    </app-empty-state>
+  </section>
 </div>

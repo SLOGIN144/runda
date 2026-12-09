@@ -120,3 +120,87 @@
     .gostitelj { text-align: center; }
   }
 }
+
+// Razdelka pod vhodom (Kako deluje, Tri predloge)
+.razdelek {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  border-top: 3px solid var(--crna);
+
+  h2 {
+    margin: 0;
+    font-family: 'Rye', serif;
+    font-weight: 400;
+    font-size: 32px;
+    color: var(--rumena);
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 700;
+  }
+
+  p {
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+// Trije koraki v vrsti, na telefonu drug pod drugim
+.koraki {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 22px;
+    background: var(--zelena-svetla);
+    border: 3px solid var(--crna);
+    border-radius: 14px;
+  }
+
+  .stevilka {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Rye', serif;
+    font-size: 22px;
+    color: var(--zelena);
+    background: var(--medenina);
+    border: 3px solid var(--crna);
+    border-radius: 50%;
+  }
+
+  p { color: var(--besedilo-mehko); }
+}
+
+// Kremne kartice predlog (kot kartice iger)
+.predloga {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  background: var(--krem);
+  color: var(--rjava);
+  border: 3px solid var(--crna);
+  border-radius: 14px;
+
+  .oznaka-polja { color: var(--opeka-temna); }
+
+  h3 { color: var(--zelena); }
+
+  .primer {
+    font-style: italic;
+    font-weight: 600;
+  }
+}

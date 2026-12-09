@@ -200,3 +200,30 @@ main.vsebina > :not(router-outlet) {
     border-top: 2px solid #C9B892;
   }
 }
+
+// Gumbi-filtri v obliki tablet (Raziskuj, Moje igre)
+.filtri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  button {
+    height: 44px;
+    padding: 0 16px;
+    font-family: 'Bitter', serif;
+    font-size: 15px;
+    font-weight: 600;
+    background: transparent;
+    color: var(--krem);
+    border: 2px solid var(--rob);
+    border-radius: 999px;
+    cursor: pointer;
+
+    &.izbran {
+      font-weight: 700;
+      background: var(--rumena);
+      color: var(--zelena);
+      border-color: var(--crna);
+    }
+  }
+}

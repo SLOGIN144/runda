@@ -58,6 +58,38 @@
   }
 }
 
+// Pravila pod imenom igre
+.pravila {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 2px dashed var(--rob);
+  }
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    font-size: 16px;
+    border-bottom: 2px dashed var(--rob);
+
+    span { color: var(--besedilo-mehko); }
+
+    strong {
+      text-align: right;
+      color: var(--rumena);
+    }
+  }
+}
+
 // Desno: igralci
 // <app-panel class="miza">
 .miza {
