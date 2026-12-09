@@ -1,0 +1,60 @@
+// Komponenta je sama element v vrstici .admin
+:host {
+  flex: 1 1 200px;
+  max-width: 240px;
+  display: flex;
+}
+
+.meni {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 24px 16px;
+  background: var(--zelena-temna);
+  border-right: 3px solid var(--crna);
+
+  .znacka {
+    align-self: flex-start;
+    margin: 0 0 12px 14px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--zelena);
+    background: var(--medenina);
+    border-radius: 6px;
+  }
+
+  a {
+    padding: 12px 14px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+
+    &.aktivna {
+      font-weight: 700;
+      background: var(--zelena-svetla);
+      border-left: 4px solid var(--rumena);
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  :host { max-width: none; }
+
+  .meni {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 12px 16px;
+    border-right: 0;
+    border-bottom: 3px solid var(--crna);
+
+    .znacka { margin: 0 8px 0 0; }
+
+    a { padding: 8px 10px; }
+  }
+}

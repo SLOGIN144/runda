@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { AdminMenu } from '../../components/admin-menu/admin-menu';
 
 @Component({
   selector: 'app-admin-users',
-  imports: [RouterLink],
+  imports: [AdminMenu],
   templateUrl: './admin-users.html',
   // isti videz kot glavna admin stran (meni + tabela)
   styleUrl: '../admin/admin.scss',

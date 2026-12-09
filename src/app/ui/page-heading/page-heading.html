@@ -1,0 +1,10 @@
+<div class="glava">
+  <div>
+    <!-- [hidden] skrije povezavo ali podnaslov, če ju ne podamo -->
+    <a class="nazaj" [routerLink]="nazajPovezava()" [hidden]="!nazaj()">← {{ nazaj() }}</a>
+    <h1>{{ naslov() }}</h1>
+    <p class="podnaslov" [hidden]="!podnaslov()">{{ podnaslov() }}</p>
+  </div>
+  <!-- sem pridejo gumbi na desni, če jih podamo -->
+  <ng-content></ng-content>
+</div>

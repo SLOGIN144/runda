@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { AdminMenu } from '../../components/admin-menu/admin-menu';
 import { StatCard } from '../../ui/stat-card/stat-card';
 
 @Component({
   selector: 'app-admin',
-  imports: [RouterLink, StatCard],
+  imports: [AdminMenu, StatCard],
   templateUrl: './admin.html',
   styleUrl: './admin.scss',
 })

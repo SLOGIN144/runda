@@ -4,25 +4,6 @@
   gap: 28px;
 }
 
-.glava {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
-
-  .nazaj {
-    font-size: 14px;
-    color: var(--besedilo-mehko);
-  }
-
-  h1 {
-    margin: 6px 0 0;
-    font-size: 36px;
-    font-weight: 700;
-  }
-}
-
 .stolpca {
   display: flex;
   flex-wrap: wrap;
@@ -139,6 +120,19 @@
       font-size: 17px;
       background: var(--krem);
       color: var(--zelena);
+      border: 3px solid var(--crna);
+      border-radius: 10px;
+    }
+
+    // izbira divjosti za novo vprašanje
+    select {
+      height: 54px;
+      padding: 0 12px;
+      font-family: 'Bitter', serif;
+      font-size: 16px;
+      font-weight: 700;
+      background: var(--krem);
+      color: var(--opeka-temna);
       border: 3px solid var(--crna);
       border-radius: 10px;
     }

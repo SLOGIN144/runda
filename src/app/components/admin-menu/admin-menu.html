@@ -1,0 +1,8 @@
+<!-- Stranski meni admin plošče -->
+<nav class="meni">
+  <span class="znacka">Admin</span>
+  <a routerLink="/admin">Pregled</a>
+  <a routerLink="/admin" [class.aktivna]="aktivna() === 'vprasanja'">Vprašanja</a>
+  <a routerLink="/admin/igre" [class.aktivna]="aktivna() === 'igre'">Igre</a>
+  <a routerLink="/admin/uporabniki" [class.aktivna]="aktivna() === 'uporabniki'">Uporabniki</a>
+</nav>

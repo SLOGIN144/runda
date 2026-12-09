@@ -1,15 +1,11 @@
 <div class="stran">
 
-  <div class="glava">
-    <div>
-      <a class="nazaj" routerLink="/moje-igre">← Moje igre</a>
-      <h1>Urejanje igre</h1>
-    </div>
+  <app-page-heading naslov="Urejanje igre" nazaj="Moje igre" nazajPovezava="/moje-igre">
     <div class="vrsta-gumbov">
       <app-button vrsta="obroba">Shrani osnutek</app-button>
       <a class="povezava" routerLink="/soba/K7QX"><app-button>Igraj zdaj</app-button></a>
     </div>
-  </div>
+  </app-page-heading>
 
   <div class="stolpca">
 
@@ -52,6 +48,12 @@
         <label for="novo" class="oznaka-polja">Dodaj svoje vprašanje</label>
         <div class="vrsta">
           <input id="novo" type="text" placeholder="… zaspal na avtobusu in zamudil postajo?">
+          <label for="novo-divjost" class="skrito">Divjost vprašanja</label>
+          <select id="novo-divjost">
+            <option>Mild</option>
+            <option selected>Spicy</option>
+            <option>Extreme</option>
+          </select>
           <app-button vrsta="opeka">Dodaj</app-button>
         </div>
       </div>

@@ -4,25 +4,6 @@
   gap: 28px;
 }
 
-.glava {
-  .nazaj {
-    font-size: 14px;
-    color: var(--besedilo-mehko);
-  }
-
-  h1 {
-    margin: 6px 0 0;
-    font-size: 36px;
-    font-weight: 700;
-  }
-
-  .namig {
-    margin: 4px 0 0;
-    font-size: 15px;
-    color: var(--sivo);
-  }
-}
-
 .statistika {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));

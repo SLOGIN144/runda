@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { PageHeading } from '../../ui/page-heading/page-heading';
 import { RouterLink } from '@angular/router';
 import { TextInput } from '../../ui/text-input/text-input';
 import { Button } from '../../ui/button/button';
@@ -9,7 +10,7 @@ import { QuestionListItem } from '../../components/question-list-item/question-l
 
 @Component({
   selector: 'app-game-editor',
-  imports: [RouterLink, TextInput, Button, Panel, TemplatePicker, WildnessPicker, QuestionListItem],
+  imports: [PageHeading, RouterLink, TextInput, Button, Panel, TemplatePicker, WildnessPicker, QuestionListItem],
   templateUrl: './game-editor.html',
   styleUrl: './game-editor.scss',
 })
