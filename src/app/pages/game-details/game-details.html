@@ -1,0 +1,58 @@
+<div class="stran">
+
+  <div class="glava">
+    <div>
+      <a class="nazaj" routerLink="/raziskuj">← Raziskuj</a>
+      <span class="predloga">Kdo bi najverjetneje</span>
+      <h1>Maturantski izlet</h1>
+      <p class="avtor">avtor <strong>filip_v</strong> · ustvarjeno 14. 11. 2026</p>
+    </div>
+    <a class="povezava" routerLink="/soba/K7QX"><app-button velikost="velik">Igraj to igro</app-button></a>
+  </div>
+
+  <div class="podatki">
+    <app-stat-card oznaka="Vprašanja" stevilka="24"></app-stat-card>
+    <app-stat-card oznaka="Divjost" stevilka="Spicy"></app-stat-card>
+    <app-stat-card oznaka="Odigrano" stevilka="9×"></app-stat-card>
+    <app-stat-card oznaka="Igralcev" stevilka="3–12"></app-stat-card>
+  </div>
+
+  <div class="stolpca">
+
+    <!-- Levo: opis in pravila -->
+    <app-panel naslov="O igri" class="opis">
+      <p>Za vse, ki gremo junija na maturantski izlet. Vprašanja o tem, kdo bo zamudil avtobus, kdo bo prvi zaspal in kdo bo domov prinesel največ spominkov.</p>
+
+      <div class="oznake">
+        <app-badge vrsta="javna">Javna</app-badge>
+      </div>
+
+      <div class="pravila">
+        <span class="oznaka-polja">Pravila</span>
+        <ul>
+          <li>Kdor dobi največ glasov, pije <strong>2 požirka</strong>.</li>
+          <li>Pri izenačenju pijeta oba.</li>
+        </ul>
+      </div>
+    </app-panel>
+
+    <!-- Desno: nekaj vprašanj za pokušino -->
+    <app-panel naslov="Primeri vprašanj" class="primeri">
+      <ol>
+        <li>
+          <span class="besedilo">… pozabil potni list doma?</span>
+          <app-badge vrsta="mild">Mild</app-badge>
+        </li>
+        <li>
+          <span class="besedilo">… zamudil avtobus na postajališču?</span>
+          <app-badge vrsta="mild">Mild</app-badge>
+        </li>
+        <li>
+          <span class="besedilo">… se prvi zaljubil v vodiča?</span>
+        </li>
+      </ol>
+      <p class="namig">Ostalih 21 vprašanj vidiš med igro.</p>
+    </app-panel>
+
+  </div>
+</div>

@@ -1,0 +1,76 @@
+<div class="admin">
+
+  <!-- Stranski meni -->
+  <nav class="meni">
+    <span class="znacka">Admin</span>
+    <a routerLink="/admin">Pregled</a>
+    <a routerLink="/admin">Vprašanja</a>
+    <a routerLink="/admin/igre">Igre</a>
+    <a routerLink="/admin/uporabniki" class="aktivna">Uporabniki</a>
+  </nav>
+
+  <div class="glavni">
+    <div class="naslov">
+      <div>
+        <h1>Uporabniki</h1>
+        <p class="namig">Gostitelji, ki so se registrirali. Admin lahko zablokira tistega, ki krši pravila.</p>
+      </div>
+      <label for="filter" class="skrito">Išči uporabnike</label>
+      <input id="filter" type="search" placeholder="Išči …">
+    </div>
+
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Uporabniško ime</th>
+            <th>E-pošta</th>
+            <th>Registracija</th>
+            <th>Iger</th>
+            <th>Vloga</th>
+            <th><span class="skrito">Dejanja</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>filip_v</td>
+            <td>filip&#64;primer.si</td>
+            <td>2. 11. 2026</td>
+            <td>3</td>
+            <td>Admin</td>
+            <td class="dejanja"></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>tina_k</td>
+            <td>tina&#64;primer.si</td>
+            <td>5. 11. 2026</td>
+            <td>2</td>
+            <td>Gostitelj</td>
+            <td class="dejanja"><a href="#" class="brisi">Blokiraj</a></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>jan.p</td>
+            <td>jan&#64;primer.si</td>
+            <td>9. 11. 2026</td>
+            <td>1</td>
+            <td>Gostitelj</td>
+            <td class="dejanja"><a href="#" class="brisi">Blokiraj</a></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>luka99</td>
+            <td>luka&#64;primer.si</td>
+            <td>17. 11. 2026</td>
+            <td>4</td>
+            <td>Gostitelj</td>
+            <td class="dejanja"><a href="#" class="brisi">Blokiraj</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

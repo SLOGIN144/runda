@@ -1,0 +1,120 @@
+.stran {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.glava {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+
+  .nazaj {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: var(--besedilo-mehko);
+  }
+
+  .predloga {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--medenina);
+  }
+
+  h1 {
+    margin: 6px 0 0;
+    font-family: 'Rye', serif;
+    font-weight: 400;
+    font-size: 44px;
+    color: var(--rumena);
+  }
+
+  .avtor {
+    margin: 6px 0 0;
+    font-size: 15px;
+    color: var(--besedilo-mehko);
+  }
+}
+
+// Štiri številke v vrsti
+.podatki {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.stolpca {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 28px;
+
+  app-panel {
+    flex: 1 1 380px;
+    min-width: 0;
+  }
+}
+
+.opis {
+  p {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .oznake {
+    display: flex;
+    gap: 8px;
+  }
+
+  .pravila ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+    line-height: 1.8;
+    color: var(--besedilo-mehko);
+  }
+}
+
+// Seznam vprašanj na kremnih vrsticah (kot v urejevalniku)
+.primeri {
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--krem);
+    color: var(--rjava);
+    border: 2px solid var(--crna);
+    border-radius: 10px;
+  }
+
+  .besedilo {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .namig {
+    margin: 0;
+    font-size: 14px;
+    color: var(--sivo);
+  }
+}
+
+@media (max-width: 700px) {
+  .glava h1 { font-size: 34px; }
+}

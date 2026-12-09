@@ -13,6 +13,10 @@ import { JoinRoom } from './pages/join-room/join-room';
 import { ReportQuestion } from './pages/report-question/report-question';
 import { Vote } from './pages/vote/vote';
 import { Admin } from './pages/admin/admin';
+import { AdminUsers } from './pages/admin-users/admin-users';
+import { AdminGames } from './pages/admin-games/admin-games';
+import { GameDetails } from './pages/game-details/game-details';
+import { History } from './pages/history/history';
 
 export const routes: Routes = [
   { path: '', component: Home },
@@ -20,7 +24,9 @@ export const routes: Routes = [
   { path: 'registracija', component: Register },
   { path: 'moje-igre', component: MyGames },
   { path: 'igra/nova', component: NewGame },
+  { path: 'igra/:id', component: GameDetails },
   { path: 'igra/:id/uredi', component: GameEditor },
+  { path: 'zgodovina', component: History },
   { path: 'raziskuj', component: Explore },
   { path: 'soba/:koda', component: Lobby },
   { path: 'soba/:koda/igra', component: Play },
@@ -29,5 +35,7 @@ export const routes: Routes = [
   { path: 'soba/:koda/pridruzi', component: JoinRoom },
   { path: 'soba/:koda/prijavi', component: ReportQuestion },
   { path: 'admin', component: Admin },
+  { path: 'admin/uporabniki', component: AdminUsers },
+  { path: 'admin/igre', component: AdminGames },
   { path: '**', redirectTo: '' }
 ];

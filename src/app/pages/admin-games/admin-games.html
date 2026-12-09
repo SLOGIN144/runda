@@ -1,0 +1,81 @@
+<div class="admin">
+
+  <!-- Stranski meni -->
+  <nav class="meni">
+    <span class="znacka">Admin</span>
+    <a routerLink="/admin">Pregled</a>
+    <a routerLink="/admin">Vprašanja</a>
+    <a routerLink="/admin/igre" class="aktivna">Igre</a>
+    <a routerLink="/admin/uporabniki">Uporabniki</a>
+  </nav>
+
+  <div class="glavni">
+    <div class="naslov">
+      <div>
+        <h1>Javne igre</h1>
+        <p class="namig">Igre, ki jih vidijo vsi v Raziskuj. Admin lahko neprimerno igro skrije ali izbriše.</p>
+      </div>
+      <label for="filter" class="skrito">Išči igre</label>
+      <input id="filter" type="search" placeholder="Išči …">
+    </div>
+
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Ime igre</th>
+            <th>Predloga</th>
+            <th>Divjost</th>
+            <th>Vprašanj</th>
+            <th>Avtor</th>
+            <th>Prijav</th>
+            <th><span class="skrito">Dejanja</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><a routerLink="/igra/1">Maturantski izlet</a></td>
+            <td>Kdo bi najverjetneje</td>
+            <td>Spicy</td>
+            <td>24</td>
+            <td>filip_v</td>
+            <td>0</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><a routerLink="/igra/4">Brucovanje 2026</a></td>
+            <td>Še nikoli nisem</td>
+            <td>Spicy</td>
+            <td>40</td>
+            <td>tina_k</td>
+            <td>1</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><a routerLink="/igra/5">Družinsko kosilo</a></td>
+            <td>Kdo bi najverjetneje</td>
+            <td>Mild</td>
+            <td>18</td>
+            <td>jan.p</td>
+            <td>0</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td><a routerLink="/igra/6">Brez milosti</a></td>
+            <td>Resnica ali izziv</td>
+            <td>Extreme</td>
+            <td>55</td>
+            <td>luka99</td>
+            <td>3</td>
+            <td class="dejanja"><a href="#">Skrij</a><a href="#" class="brisi">Izbriši</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

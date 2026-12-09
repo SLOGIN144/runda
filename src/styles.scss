@@ -166,3 +166,37 @@ main.vsebina > :not(router-outlet) {
 
   .prostor { flex: 1; }
 }
+
+// Tabela s kremnimi vrsticami (Zgodovina, admin …)
+// Na ozkem zaslonu se pomika vodoravno znotraj okvirja.
+.tabela {
+  overflow-x: auto;
+  border: 3px solid var(--crna);
+  border-radius: 12px;
+
+  table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    font-size: 15px;
+    background: var(--krem);
+    color: var(--zelena);
+  }
+
+  thead tr {
+    text-align: left;
+    background: var(--pesek);
+  }
+
+  th {
+    padding: 12px 14px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  td {
+    padding: 12px 14px;
+    border-top: 2px solid #C9B892;
+  }
+}

@@ -1,0 +1,55 @@
+<div class="stran">
+
+  <div class="glava">
+    <div>
+      <a class="nazaj" routerLink="/moje-igre">← Moje igre</a>
+      <h1>Zgodovina iger</h1>
+      <p class="namig">Runde, ki si jih gostil ti.</p>
+    </div>
+  </div>
+
+  <div class="statistika">
+    <app-stat-card oznaka="Odigranih rund" stevilka="14"></app-stat-card>
+    <app-stat-card oznaka="Igralcev skupaj" stevilka="87"></app-stat-card>
+    <app-stat-card oznaka="Požirkov" stevilka="312"></app-stat-card>
+  </div>
+
+  <div class="tabela">
+    <table>
+      <thead>
+        <tr>
+          <th>Datum</th>
+          <th>Igra</th>
+          <th>Igralci</th>
+          <th>Največ je pil</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>6. 12. 2026</td>
+          <td><a routerLink="/igra/1">Maturantski izlet</a></td>
+          <td>8</td>
+          <td><strong>Luka</strong> <span class="pozirki">· 11 požirkov</span></td>
+        </tr>
+        <tr>
+          <td>29. 11. 2026</td>
+          <td><a routerLink="/igra/2">Rojstni dan pri Maji</a></td>
+          <td>6</td>
+          <td><strong>Maja</strong> <span class="pozirki">· 9 požirkov</span></td>
+        </tr>
+        <tr>
+          <td>21. 11. 2026</td>
+          <td><a routerLink="/igra/3">Petek po testu</a></td>
+          <td>5</td>
+          <td><strong>Tina</strong> <span class="pozirki">· 6 požirkov</span></td>
+        </tr>
+        <tr>
+          <td>14. 11. 2026</td>
+          <td><a routerLink="/igra/1">Maturantski izlet</a></td>
+          <td>10</td>
+          <td><strong>Jan</strong> <span class="pozirki">· 13 požirkov</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
