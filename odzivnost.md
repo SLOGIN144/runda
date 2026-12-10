@@ -20,3 +20,7 @@ Pregledano 9. 12. 2026 v brskalniku pri širinah **375 px** (telefon), **768 px*
 ## Kako preveriš sam
 
 V Chromu odpri DevTools (F12), klikni ikono telefona (Toggle device toolbar) in zgoraj izberi širino 375, 768 ali 1280.
+
+## Končni pregled (Teden 6, issue #34)
+
+Vseh 20 poti sem odprl na širinah 360, 768 in 1280 px in preveril, ali se stran kje vodoravno drsi. Nobena stran ni širša od zaslona. Vodoravno se drsijo samo deli, ki so tako narejeni namenoma: glavni meni na telefonu in tabele v Zgodovini in pri adminu (v svojem okvirju). Popravek: meni admina je na telefonu prej skočil v dve vrstici, zdaj je ena vrstica, ki se drsi, kot glavni meni. V konzoli brskalnika ni napak.

@@ -26,7 +26,8 @@
     }
 
     // meni pod logotipom čez vso širino
-    app-nav {
+    // (samo z vsemi povezavami; gost ima le gumb Prijava, ki ostane desno od logotipa)
+    app-nav:not(.gost) {
       width: 100%;
       min-width: 0;
     }

@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { TextInput } from './text-input';
 
@@ -8,7 +9,9 @@ describe('TextInput', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TextInput]
+      imports: [TextInput],
+      // komponente z routerLink rabijo usmerjevalnik
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

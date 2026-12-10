@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { GameEditor } from './game-editor';
 
@@ -8,7 +9,9 @@ describe('GameEditor', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [GameEditor]
+      imports: [GameEditor],
+      // komponente z routerLink rabijo usmerjevalnik
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

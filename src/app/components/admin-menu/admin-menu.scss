@@ -48,15 +48,22 @@
   :host { max-width: none; }
 
   .meni {
+    // ena vrstica, ki se po potrebi drsi vstran (kot glavni meni na telefonu)
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
+    overflow-x: auto;
     padding: 12px 16px;
     border-right: 0;
     border-bottom: 3px solid var(--crna);
 
     .znacka { margin: 0 8px 0 0; }
 
-    a { padding: 8px 10px; }
+    .znacka { flex-shrink: 0; }
+
+    a {
+      padding: 8px 10px;
+      white-space: nowrap;
+    }
   }
 }

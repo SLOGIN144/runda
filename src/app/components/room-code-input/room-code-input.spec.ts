@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { RoomCodeInput } from './room-code-input';
 
@@ -8,7 +9,9 @@ describe('RoomCodeInput', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [RoomCodeInput]
+      imports: [RoomCodeInput],
+      // komponente z routerLink rabijo usmerjevalnik
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

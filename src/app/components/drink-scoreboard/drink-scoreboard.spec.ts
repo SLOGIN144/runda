@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { DrinkScoreboard } from './drink-scoreboard';
 
@@ -8,7 +9,9 @@ describe('DrinkScoreboard', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [DrinkScoreboard]
+      imports: [DrinkScoreboard],
+      // komponente z routerLink rabijo usmerjevalnik
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

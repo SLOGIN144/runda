@@ -18,7 +18,7 @@ Skupaj je **45 komponent**: 3 v `layout/`, 10 v `ui/`, 12 v `components/` in 20 
 | Komponenta | Opis | Vhodi |
 |---|---|---|
 | `header` | glava z logotipom | – |
-| `nav` | povezave Raziskuj, Moje igre, Zgodovina, Profil, Admin, Prijava. Na telefonu je to ena vrstica, ki se pomika vodoravno. | – |
+| `nav` | povezave Raziskuj, Moje igre, Zgodovina, Profil, Admin, Prijava. Na telefonu je to ena vrstica, ki se pomika vodoravno. Na straneh za neprijavljene (domov, prijava, registracija, strani igralca na telefonu) pokaže samo gumb »Prijava«. | – |
 | `footer` | noga z opozorilom »Pij odgovorno« | – |
 
 ### `ui/` (osnovni gradniki brez vsebine aplikacije)

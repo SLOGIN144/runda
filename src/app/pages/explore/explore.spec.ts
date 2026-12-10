@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { Explore } from './explore';
 
@@ -8,7 +9,9 @@ describe('Explore', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Explore]
+      imports: [Explore],
+      // komponente z routerLink rabijo usmerjevalnik
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

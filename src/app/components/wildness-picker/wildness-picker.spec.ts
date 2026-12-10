@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { WildnessPicker } from './wildness-picker';
 
@@ -8,7 +9,9 @@ describe('WildnessPicker', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [WildnessPicker]
+      imports: [WildnessPicker],
+      // komponente z routerLink rabijo usmerjevalnik
+      providers: [provideRouter([])]
     })
     .compileComponents();
 

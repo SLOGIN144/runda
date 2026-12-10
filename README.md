@@ -163,6 +163,23 @@ runda/
 
 Podrobno o komponentah: [komponente.md](komponente.md).
 
+## Komponente
+
+Aplikacija ima **45 lastnih komponent** (3 v `layout/`, 10 v `ui/`, 12 v `components/` in 20 strani v `pages/`). Vse so samostojne (standalone) in dobijo podatke z `input()` signali, zato je ista komponenta lahko na več mestih z različno vsebino.
+
+Največkrat uporabljene:
+
+| Komponenta | Uporabljena na | Primer |
+|---|---|---|
+| `app-button` | 17 straneh | `<app-button vrsta="opeka" velikost="mal">Igraj</app-button>` |
+| `app-panel` | 8 straneh | temen okvir z naslovom (urejevalnik, čakalnica, profil …) |
+| `app-text-input` | 5 straneh | polje z oznako (prijava, registracija, urejevalnik …) |
+| `app-page-heading`, `app-stat-card` | 4 straneh | naslov strani, velika številka z oznako |
+| `app-badge`, `app-question-card`, `app-admin-menu` | 3 straneh | značka, kartica z vprašanjem, meni admina |
+| `app-game-card`, `app-player-list`, `app-wildness-picker` … | 2 straneh | kartica igre (Moje igre, Raziskuj) |
+
+Komponente vstavljajo vsebino tudi z `<ng-content>` (npr. gumbi v `app-game-card`, polje v `app-form-field`).
+
 ## Napredek glede na načrt iz 1. tedna
 
 | Načrt | Stanje |
@@ -191,6 +208,19 @@ Podrobno o komponentah: [komponente.md](komponente.md).
 | 3 | obrazci, seznami, kartice, enoten videz, odzivnost | vsi glavni zasloni, obrazci, SCSS spremenljivke, meni za telefon | dolg meni na ozkem zaslonu | čiščenje komponent |
 | 4 | manj podvajanja, nove skupne komponente, vsi prikazi | mixini, `form-field`, `avatar`, `confirm-dialog`, profil, 404, dokumentacija | dve barvni kombinaciji imata prenizek kontrast | knjižnice UI |
 | 5 | Angular Material (vsaj 4 vrste), Font Awesome (vsaj 5 ikon) | 6 vrst Material komponent s temo »Za šankom«, 10 ikon Font Awesome | Material ima privzeto vijoličen videz in svoje velikosti, zato je bilo treba narediti lastno temo in pravila; paket `angular-fontawesome` 4 je že za Angular 21, zato je uporabljena različica 3; večji paket aplikacije (meja v `angular.json` dvignjena na 1 MB) | preverjanje, popravki, predstavitev, oddaja |
+| 6 | preverjanje zagona in prikaza, popravki, README, tabla, predstavitev, oddaja | `ng build` brez napak in opozoril, popravljeni testi (27 od 27 uspešnih), vsi zasloni preverjeni na širinah 360, 768 in 1280 px brez vodoravnega drsenja strani, meni admina na telefonu v eni vrstici, README in predstavitev | testi se niso prevedli, ker niso imeli poti do `src/styles` in usmerjevalnika (`provideRouter`) | zaledni del (glej Nadaljnji razvoj) |
+
+## Nadaljnji razvoj
+
+Čelni del je zdaj statičen osnutek: podatki so zapisani v HTML, obrazci in gumbi (razen obvestila in menija) še ne naredijo ničesar. Še ni implementirano:
+
+- **Zaledni del:** Node.js strežnik z REST API-jem in podatkovna baza za modele iz tabele Podatkovni model.
+- **Prijava, registracija in odjava** z gesli (zgoščenimi) in sejo ali žetonom, ter **avtorizacija** po vlogah (gostitelj, admin); poti `/admin` in `/moje-igre` zaščitene z Angular guardi.
+- **Storitve v Angularju** (`services/`: auth, game, room), ki podatke dobijo z zaledja; seznami se izrišejo z `@for`, prazna stanja pa z `@if` in komponento `empty-state`.
+- **Obrazci:** Angular reactive forms s preverjanjem (napake že prikazuje `app-form-field`).
+- **Prava soba v živo:** igralci se pridružijo s kodo, glasovi in požirki se sproti posodabljajo prek WebSocketa.
+- **Moderacija:** prijave vprašanj gredo adminu, ki jih skrije ali izbriše.
+- Pozneje: igralci predlagajo vprašanja, nove predloge iger (Skrita misija, Hitri odziv, Kaos kartice), nalaganje strani po potrebi (lazy loading), da bo začetni paket manjši.
 
 ## Naloge
 
@@ -206,3 +236,10 @@ ng serve
 ```
 
 Aplikacija se odpre na `http://localhost:4200/`.
+
+Prevajanje in testi:
+
+```bash
+ng build
+ng test --watch=false
+```
