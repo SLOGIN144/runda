@@ -180,6 +180,52 @@ Največkrat uporabljene:
 
 Komponente vstavljajo vsebino tudi z `<ng-content>` (npr. gumbi v `app-game-card`, polje v `app-form-field`).
 
+### Seznam komponent
+
+Strani (`pages/`) so v tabeli Zasloni zgoraj, ena stran je ena komponenta. Ostale komponente:
+
+#### `layout/` (okvir okoli vseh strani)
+
+| Komponenta | Opis | Vhodi |
+|---|---|---|
+| `header` | glava z logotipom | – |
+| `nav` | povezave Raziskuj, Moje igre, Zgodovina, Profil, Admin, Prijava. Na telefonu je to ena vrstica, ki se pomika vodoravno. Na straneh za neprijavljene (domov, prijava, registracija, strani igralca na telefonu) pokaže samo gumb »Prijava«. | – |
+| `footer` | noga z opozorilom »Pij odgovorno« | – |
+
+#### `ui/` (osnovni gradniki brez vsebine aplikacije)
+
+| Komponenta | Opis | Vhodi |
+|---|---|---|
+| `button` | gumb v štirih barvah, s stanji hover, focus in disabled; znotraj je Material `matButton` | `vrsta`, `velikost`, `siroko`, `onemogocen` |
+| `badge` | majhna okrogla značka | `vrsta` |
+| `panel` | temen okvir z naslovom | `naslov` |
+| `stat-card` | velika številka z oznako | `stevilka`, `oznaka` |
+| `text-input` | polje z oznako | `oznaka`, `tip`, `namig`, `vrednost` |
+| `text-area` | večvrstično polje z oznako | `oznaka`, `namig`, `vrstice` |
+| `page-heading` | naslov strani (PageTitle) s povezavo nazaj, podnaslovom in prostorom za gumbe | `naslov`, `podnaslov`, `nazaj`, `nazajPovezava` |
+| `form-field` | oznaka, poljubno polje (vstavljeno noter), namig in sporočilo o napaki | `oznaka`, `za`, `namig`, `napaka` |
+| `avatar` | krogec z začetnico | `ime`, `barva`, `velikost` |
+| `confirm-dialog` | okno za potrditev (vgrajen HTML `popover`, odpre ga gumb s `popovertarget`) | `id`, `naslov`, `besedilo`, `potrdi` |
+
+#### `components/` (deli, ki poznajo igro)
+
+| Komponenta | Opis | Vhodi |
+|---|---|---|
+| `game-card` | kremna kartica igre, gumbi so vstavljeni noter; zgoraj desno še značka in gumb z atributom `meni` | `predloga`, `ime`, `opis` |
+| `question-card` | velika kartica z vprašanjem | `predloga`, `besedilo`, `majhna` |
+| `question-list-item` | vrstica vprašanja v urejevalniku, pred brisanjem odpre `confirm-dialog`; koš je ikona Font Awesome z Material namigom | `stevilka`, `besedilo`, `divjost` |
+| `player-list` | igralci kot ploščice (čakalnica) ali oznake »je glasoval« (igra) | `vrsta` |
+| `drink-scoreboard` | lestvica požirkov | – |
+| `wildness-picker` | izbira divjosti Mild / Spicy / Extreme | – |
+| `template-picker` | izbira ene od treh predlog | `izbrana`, `opisi` |
+| `room-code-input` | vnos kode sobe na domači strani | – |
+| `auth-box` | okvir obrazca za prijavo in registracijo | `naslov`, `opis` |
+| `empty-state` | črtkan okvir za prazen seznam (»Še nimaš iger«), gumb je vstavljen noter | `naslov`, `besedilo` |
+| `admin-menu` | stranski meni admin plošče | `aktivna` (`vprasanja`, `igre`, `uporabniki`) |
+| `bar-shelves` | ilustracija s policami in steklenicami na domači strani | – |
+
+Hierarhija in podrobnosti: [komponente.md](komponente.md).
+
 ## Napredek glede na načrt iz 1. tedna
 
 | Načrt | Stanje |
@@ -201,14 +247,14 @@ Komponente vstavljajo vsebino tudi z `<ng-content>` (npr. gumbi v `app-game-card
 
 ## Dnevnik napredka
 
-| Teden | Načrtovano | Narejeno | Težave | Sledi |
+| Teden | Načrtovano | Dejansko izdelano | Težave | Kaj sledi |
 |---|---|---|---|---|
 | 1 | ideja, vloge, podatkovni model, osnutki zaslonov, seznam komponent, Angular projekt | načrt v README, dizajn »Za šankom«, tabla GitHub Projects, prazen Angular 20 projekt | iskanje ideje, ki ni ena izmed milijona enakih | komponente |
 | 2 | komponente z Angular CLI, glava, navigacija, noga, statične strani | layout, glavni zasloni, prve skupne komponente | brez `@if` in `@for` je veliko ponavljanja v HTML | razširitev zaslonov |
 | 3 | obrazci, seznami, kartice, enoten videz, odzivnost | vsi glavni zasloni, obrazci, SCSS spremenljivke, meni za telefon | dolg meni na ozkem zaslonu | čiščenje komponent |
 | 4 | manj podvajanja, nove skupne komponente, vsi prikazi | mixini, `form-field`, `avatar`, `confirm-dialog`, profil, 404, dokumentacija | dve barvni kombinaciji imata prenizek kontrast | knjižnice UI |
 | 5 | Angular Material (vsaj 4 vrste), Font Awesome (vsaj 5 ikon) | 6 vrst Material komponent s temo »Za šankom«, 10 ikon Font Awesome | Material ima privzeto vijoličen videz in svoje velikosti, zato je bilo treba narediti lastno temo in pravila; paket `angular-fontawesome` 4 je že za Angular 21, zato je uporabljena različica 3; večji paket aplikacije (meja v `angular.json` dvignjena na 1 MB) | preverjanje, popravki, predstavitev, oddaja |
-| 6 | preverjanje zagona in prikaza, popravki, README, tabla, predstavitev, oddaja | `ng build` brez napak in opozoril, popravljeni testi (27 od 27 uspešnih), vsi zasloni preverjeni na širinah 360, 768 in 1280 px brez vodoravnega drsenja strani, meni admina na telefonu v eni vrstici, README in predstavitev | testi se niso prevedli, ker niso imeli poti do `src/styles` in usmerjevalnika (`provideRouter`) | zaledni del (glej Nadaljnji razvoj) |
+| 6 | preverjanje zagona in prikaza, popravki, README, tabla, predstavitev, oddaja | `ng build` brez napak in opozoril, popravljeni testi (27 od 27 uspešnih), vsi zasloni preverjeni na širinah 360, 768 in 1280 px brez vodoravnega drsenja strani, meni admina na telefonu v eni vrstici, neprijavljen obiskovalec v glavi vidi samo »Prijava«, README in predstavitev | testi se niso prevedli, ker niso imeli poti do `src/styles` in usmerjevalnika (`provideRouter`) | zaledni del (glej Nadaljnji razvoj) |
 
 ## Nadaljnji razvoj
 
@@ -226,7 +272,7 @@ Komponente vstavljajo vsebino tudi z `<ng-content>` (npr. gumbi v `app-game-card
 
 Naloge po tednih so v [GitHub Issues](https://github.com/SLOGIN144/runda/issues) (milestoni »Teden 1«, »Teden 2« …) in na tabli GitHub Projects.
 
-## Zagon
+## Namestitev in zagon
 
 Potrebuješ Node.js in Angular CLI (`npm install -g @angular/cli`).
 
